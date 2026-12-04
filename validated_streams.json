@@ -95636,5 +95636,401 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "Prima.ru",
+    "feed": "SD",
+    "title": "\u041f\u0440\u0438\u043c\u0430",
+    "url": "https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_OTT_SIB_KRSK_STS/variant.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": "WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer",
+    "referrer": null
+  },
+  {
+    "channel": "PrimaCool.cz",
+    "feed": "SD",
+    "title": "Prima Cool",
+    "url": "http://88.212.15.50/live/prima_cool_cz_avc/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaCoolSK.sk",
+    "feed": "SD",
+    "title": "Prima Cool SK",
+    "url": "http://88.212.15.50/live/prima_cool_avc_25p/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaFree.it",
+    "feed": "SD",
+    "title": "PrimaFree",
+    "url": "https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaKrimi.cz",
+    "feed": "SD",
+    "title": "Prima Krimi",
+    "url": "http://88.212.15.50/live/test_prima_krimi_cz/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "PrimaKrimiSK.sk",
+    "feed": "HD",
+    "title": "Prima Krimi SK",
+    "url": "http://88.212.15.50/live/prima_krimi_avc_25p/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "PrimaLove.cz",
+    "feed": "SD",
+    "title": "Prima Love",
+    "url": "http://88.212.15.50/live/prima_love_cz_avc/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaloveSK.sk",
+    "feed": "SD",
+    "title": "Prima love SK",
+    "url": "http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "PrimaMax.cz",
+    "feed": "SD",
+    "title": "Prima Max",
+    "url": "http://88.212.15.50/live/test_prima_max_cz/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "PrimaNews.ro",
+    "feed": "SD",
+    "title": "Prima News",
+    "url": "https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaShow.cz",
+    "feed": "SD",
+    "title": "Prima Show",
+    "url": "http://88.212.15.50/live/test_prima_show_hevc_25p/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaSK.sk",
+    "feed": "HD",
+    "title": "Prima SK",
+    "url": "http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "PrimaSport1.ro",
+    "feed": "SD",
+    "title": "Prima Sport 1",
+    "url": "http://91.235.165.117:8001/play/a07x/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaSport2.ro",
+    "feed": "SD",
+    "title": "Prima Sport 2",
+    "url": "http://91.235.165.117:8001/play/a07y/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaSport3.ro",
+    "feed": "SD",
+    "title": "Prima Sport 3",
+    "url": "http://91.235.165.117:8001/play/a07z/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaSport4.ro",
+    "feed": "SD",
+    "title": "Prima Sport 4",
+    "url": "http://91.235.165.117:8001/play/a080/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaSportCzechia.cz",
+    "feed": "SD",
+    "title": "Prima Sport Czechia",
+    "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaStar.cz",
+    "feed": "SD",
+    "title": "Prima Star",
+    "url": "http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaTV.it",
+    "feed": "SD",
+    "title": "Prima TV Sicilia",
+    "url": "https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaTV.ro",
+    "feed": "SD",
+    "title": "Prima TV",
+    "url": "http://89.44.231.73:7000/primatv",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Primavera15.pe",
+    "feed": "SD",
+    "title": "Primavera 15",
+    "url": "https://mc.servidor.stream:19360/8244/8244.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimaZoom.cz",
+    "feed": "SD",
+    "title": "Prima Zoom",
+    "url": "http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Prime9News.in",
+    "feed": "SD",
+    "title": "Prime9 News",
+    "url": "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Prime9News.in",
+    "feed": "SD",
+    "title": "Prime9 News",
+    "url": "https://stream.ottlive.co.in/prime9news/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Prime9News.in",
+    "feed": "SD",
+    "title": "Prime9 News",
+    "url": "https://mumt01.tangotv.in/O5aw8Zn3PRIME9NEWS/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Prime.hu",
+    "feed": "SD",
+    "title": "Prime",
+    "url": "http://88.212.7.14/live/prime/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "Prime.sy",
+    "feed": "HD",
+    "title": "Prime",
+    "url": "https://cdn.bestream.io/prime/prime.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimeAsiaTV.ca",
+    "feed": "SD",
+    "title": "Prime Asia TV",
+    "url": "http://primeasia.selfip.net/Samsung/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimeAsiaTV.ca",
+    "feed": "SD",
+    "title": "Prime Asia TV",
+    "url": "https://stream.ottlive.co.in/primeasia/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimeNews.in",
+    "feed": "SD",
+    "title": "Prime News",
+    "url": "https://stream.ottlive.co.in/primenews/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimeNews.in",
+    "feed": "SD",
+    "title": "Prime News",
+    "url": "https://cdn.pishow.tv/ott/live/1027/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimeNews.in",
+    "feed": "SD",
+    "title": "Prime News",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/primenews/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimeNews.in",
+    "feed": "SD",
+    "title": "Prime News",
+    "url": "https://mumt07.tangotv.in/zHjX9OFlPRIMENEWS/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimerTV.br",
+    "feed": "SD",
+    "title": "Primer TV",
+    "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Primired.ar",
+    "feed": "HD",
+    "title": "Primired",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrimitivosTV.cl",
+    "feed": "SD",
+    "title": "Primitivos TV",
+    "url": "https://5eaccbab48461.streamlock.net:1936/heqhvtgebg/heqhvtgebg/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Primocanale.it",
+    "feed": "SD",
+    "title": "Primocanale",
+    "url": "https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "PrivescEuTV.md",
+    "feed": "SD",
+    "title": "Privesc.Eu TV",
+    "url": "https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8",
+    "quality": "2160p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ProArena.ro",
+    "feed": "HD",
+    "title": "Pro Arena HD",
+    "url": "http://91.235.165.117:8001/play/a082/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
