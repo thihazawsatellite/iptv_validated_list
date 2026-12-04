@@ -112876,5 +112876,235 @@
     "labels": [],
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "referrer": null
+  },
+  {
+    "channel": "Sport2.hu",
+    "feed": "SD",
+    "title": "Sport 2",
+    "url": "http://88.212.7.14/live/sport2_hun/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "Sport.sk",
+    "feed": "SD",
+    "title": ":\u0160port",
+    "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Sport.uz",
+    "feed": "SD",
+    "title": "Sport",
+    "url": "https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportExtra.ro",
+    "feed": "SD",
+    "title": "Sport Extra",
+    "url": "http://91.235.165.117:8001/play/a087/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Sportitalia.it",
+    "feed": "SD",
+    "title": "Sport Italia",
+    "url": "https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Sportitalia.it",
+    "feed": "SD",
+    "title": "Sports Italia",
+    "url": "https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportitaliaSolocalcio.it",
+    "feed": "SD",
+    "title": "Sportitalia Solocalcio",
+    "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportitaliaSolocalcio.it",
+    "feed": "SD",
+    "title": "Sportitalia Solocalcio",
+    "url": "https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Sportivnyy.ru",
+    "feed": "SD",
+    "title": "Sportivnyy",
+    "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportsFirstTV.us",
+    "feed": "SD",
+    "title": "Sports First TV",
+    "url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportsGrid.us",
+    "feed": "SD",
+    "title": "SportsGrid",
+    "url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportsGrid.us",
+    "feed": "SD",
+    "title": "SportsGrid",
+    "url": "https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportsGrid.us",
+    "feed": "SD",
+    "title": "SportsGrid",
+    "url": "https://sportsgrid-klowdtv.amagi.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportsGrid.us",
+    "feed": "SD",
+    "title": "SportsGrid",
+    "url": "https://sportsgrid-plex.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportsGrid.us",
+    "feed": "SD",
+    "title": "SportsGrid",
+    "url": "https://sportsgrid-samsungus.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportsGrid.us",
+    "feed": "SD",
+    "title": "SportsGrid",
+    "url": "https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportTotalFM.ro",
+    "feed": "SD",
+    "title": "Sport Total FM",
+    "url": "https://livesptfm.com/SPTFM/Live/playlist.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SportTV.by",
+    "feed": "SD",
+    "title": "Sport TV",
+    "url": "http://media1.skifnet.by/sporttv/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SPTV.us",
+    "feed": "SD",
+    "title": "St. Pete TV (SPTV) (St Petersburg FL)",
+    "url": "https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/stpete/G0187_003/playlist.m3u8",
+    "quality": "360p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SqalaTV.pe",
+    "feed": "SD",
+    "title": "Sqala TV",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Squirrel2.es",
+    "feed": "SD",
+    "title": "Squirrel 2",
+    "url": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Squirrel.es",
+    "feed": "SD",
+    "title": "Squirrel",
+    "url": "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SRCTV.nl",
+    "feed": "SD",
+    "title": "SRC TV",
+    "url": "http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
