@@ -36870,5 +36870,307 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "CanalMultivision.do",
+    "feed": "SD",
+    "title": "Canal Multivision",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalN.pe",
+    "feed": "SD",
+    "title": "Canal N",
+    "url": "http://190.108.91.206:9050/play/a0bd/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalNets.co",
+    "feed": "SD",
+    "title": "Canal Nets",
+    "url": "https://movil.ejeserver.com/live/nets.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalNets.co",
+    "feed": "SD",
+    "title": "Canal Nets",
+    "url": "https://video.ejeserver.com/live/nets.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalOnce.mx",
+    "feed": "HD",
+    "title": "Canal Once",
+    "url": "https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalOncePlus.uy",
+    "feed": "SD",
+    "title": "Canal Once Plus",
+    "url": "https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": "https://canal11.uy"
+  },
+  {
+    "channel": "CanalOracionConSon.co",
+    "feed": "SD",
+    "title": "Canal Oraci\u00f3n Con Son",
+    "url": "https://canal.mediaserver.com.co/live/oracionconson.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalOrbe21.ar",
+    "feed": "SD",
+    "title": "Canal Orbe 21",
+    "url": "https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalParlamento.es",
+    "feed": "SD",
+    "title": "Canal Parlamento",
+    "url": "https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8",
+    "quality": "360p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalParlamentodelCongresodeJalisco.mx",
+    "feed": "SD",
+    "title": "Canal Parlamento del Congreso de Jalisco",
+    "url": "https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CANALPlus360.pl",
+    "feed": "SD",
+    "title": "CANAL+ 360",
+    "url": "http://92.114.85.87:8019/play/a003/index.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalPlus.fr",
+    "feed": "SD",
+    "title": "Canal+",
+    "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalPlusActionEurope.nl",
+    "feed": "Austria",
+    "title": "Canal+ Action Europe Austria",
+    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalPlusActionEurope.nl",
+    "feed": "Magyar",
+    "title": "Canal+ Action Europe Magyar",
+    "url": "http://193.33.39.108:9016/play/a02n",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalPlusDomo.pl",
+    "feed": "SD",
+    "title": "Canal+ Domo",
+    "url": "http://92.114.85.87:8019/play/a008/index.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalPlusGolf.at",
+    "feed": "SD",
+    "title": "Canal+ Golf",
+    "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalPlusKuchnia.pl",
+    "feed": "SD",
+    "title": "Canal+ Kuchnia",
+    "url": "http://92.114.85.87:8019/play/a009/index.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalPro.py",
+    "feed": "SD",
+    "title": "Canal Pro",
+    "url": "https://www.desde-paraguay.com/pro.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": "https://www.canalpro.com.py/en-vivo"
+  },
+  {
+    "channel": "CanalProvincial.ar",
+    "feed": "SD",
+    "title": "Canal Provincial",
+    "url": "https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8",
+    "quality": "360p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalPulpoTV.ar",
+    "feed": "SD",
+    "title": "Canal Pulpo TV",
+    "url": "https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalRCN.co",
+    "feed": "SD",
+    "title": "Canal RCN",
+    "url": "http://38.134.250.110:8000/play/a00i/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalRCN.co",
+    "feed": "SD",
+    "title": "Canal RCN",
+    "url": "http://138.121.15.230:9002/RCN/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalRCN.co",
+    "feed": "SD",
+    "title": "Canal RCN",
+    "url": "http://181.78.17.228:8081/RCN-HD/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalRCN.co",
+    "feed": "SD",
+    "title": "Canal RCN",
+    "url": "http://181.78.79.131:8000/play/a0sc",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalRCN.co",
+    "feed": "SD",
+    "title": "Canal RCN",
+    "url": "http://181.205.130.194:4000/play/a0dl",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalRCN.co",
+    "feed": "SD",
+    "title": "Canal RCN",
+    "url": "http://190.60.46.228:8888/play/a04d/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalRCN.co",
+    "feed": "SD",
+    "title": "Canal RCN",
+    "url": "http://200.59.191.177:8000/play/a004/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalRural.br",
+    "feed": "SD",
+    "title": "Canal Rural",
+    "url": "http://186.219.52.187/canal_rural/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CanalSanRoque.es",
+    "feed": "SD",
+    "title": "Canal San Roque",
+    "url": "https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
   }
 ]
