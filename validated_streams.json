@@ -52776,5 +52776,259 @@
     ],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "ESPN2.us",
+    "feed": "HD",
+    "title": "ESPN 2 HD",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN2LatinAmerica.us",
+    "feed": "Colombia",
+    "title": "ESPN 2 Latin America Colombia",
+    "url": "http://38.211.118.56:50002/play/a0fa/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN3.br",
+    "feed": "SD",
+    "title": "ESPN 3",
+    "url": "http://181.78.197.59:8000/play/a081/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN3LatinAmerica.us",
+    "feed": "South",
+    "title": "ESPN 3 Latin America",
+    "url": "http://38.250.174.39:8199/play/a01l/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN4.br",
+    "feed": "SD",
+    "title": "ESPN 4",
+    "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN4LatinAmerica.us",
+    "feed": "South",
+    "title": "ESPN 4 Latin America",
+    "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN5LatinAmerica.us",
+    "feed": "South",
+    "title": "ESPN 5 Latin America",
+    "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN6LatinAmerica.us",
+    "feed": "SD",
+    "title": "ESPN 6 Latin America",
+    "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN8TheOcho.us",
+    "feed": "ESPN8TheOchoHD",
+    "title": "ESPN8 The Ocho",
+    "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN.br",
+    "feed": "SD",
+    "title": "ESPN",
+    "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN.us",
+    "feed": "HD",
+    "title": "ESPN HD",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPNLatinAmerica.us",
+    "feed": "Colombia",
+    "title": "ESPN Latin America Colombia",
+    "url": "http://181.78.211.244:8005/play/a08q/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPNPremium.ar",
+    "feed": "HD",
+    "title": "ESPN Premium HD",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPNU.us",
+    "feed": "HD",
+    "title": "ESPNU HD",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EspoirTV.cd",
+    "feed": "SD",
+    "title": "Espoir TV",
+    "url": "https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Esport3.es",
+    "feed": "Originals",
+    "title": "Esport3",
+    "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Esport3.es",
+    "feed": "Originals",
+    "title": "Esport3",
+    "url": "https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "eSportsMaxTV.ve",
+    "feed": "SD",
+    "title": "eSports Max TV",
+    "url": "https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EspresoTV.ua",
+    "feed": "SD",
+    "title": "Espreso TV",
+    "url": "https://dash4.antik.sk/live/test_espresso/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EspresoTV.ua",
+    "feed": "SD",
+    "title": "Espreso TV",
+    "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EspresoTV.ua",
+    "feed": "SD",
+    "title": "Espreso TV",
+    "url": "https://dash2.antik.sk/live/test_espresso/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstacionLimacheTV.cl",
+    "feed": "SD",
+    "title": "Estacion Limache TV",
+    "url": "https://v4.tustreaming.cl/limachemovil/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstacionTV.cl",
+    "feed": "SD",
+    "title": "Estacion TV",
+    "url": "https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EsteponaTelevision.es",
+    "feed": "SD",
+    "title": "Estepona Televisi\u00f3n",
+    "url": "https://cloudvideo.servers10.com:8081/8022/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaGames.us",
+    "feed": "SD",
+    "title": "Estrella Games",
+    "url": "https://estrella-games-oando.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
