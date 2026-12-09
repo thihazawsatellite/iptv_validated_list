@@ -52820,5 +52820,725 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "EsperiaTV.it",
+    "feed": "SD",
+    "title": "Esperia TV",
+    "url": "http://wms.shared.streamshow.it/esperiatv/esperiatv/playlist.m3u8",
+    "quality": "480p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EsperiaTV.it",
+    "feed": "SD",
+    "title": "Esperia TV",
+    "url": "https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8",
+    "quality": "480p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN2.us",
+    "feed": "HD",
+    "title": "ESPN 2 HD",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN2LatinAmerica.us",
+    "feed": "Colombia",
+    "title": "ESPN 2 Latin America Colombia",
+    "url": "http://38.211.118.56:50002/play/a0fa/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN3.br",
+    "feed": "SD",
+    "title": "ESPN 3",
+    "url": "http://181.78.197.59:8000/play/a081/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN3LatinAmerica.us",
+    "feed": "South",
+    "title": "ESPN 3 Latin America",
+    "url": "http://38.250.174.39:8199/play/a01l/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN4.br",
+    "feed": "SD",
+    "title": "ESPN 4",
+    "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN4LatinAmerica.us",
+    "feed": "South",
+    "title": "ESPN 4 Latin America",
+    "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN5LatinAmerica.us",
+    "feed": "South",
+    "title": "ESPN 5 Latin America",
+    "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN6LatinAmerica.us",
+    "feed": "SD",
+    "title": "ESPN 6 Latin America",
+    "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN8TheOcho.us",
+    "feed": "ESPN8TheOchoHD",
+    "title": "ESPN8 The Ocho",
+    "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN.br",
+    "feed": "SD",
+    "title": "ESPN",
+    "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN.us",
+    "feed": "HD",
+    "title": "ESPN HD",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPN.us",
+    "feed": "SD",
+    "title": "ESPN",
+    "url": "http://212.5.144.156:8080/espn/index.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPNLatinAmerica.us",
+    "feed": "Colombia",
+    "title": "ESPN Latin America Colombia",
+    "url": "http://181.78.211.244:8005/play/a08q/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPNPremium.ar",
+    "feed": "HD",
+    "title": "ESPN Premium HD",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESPNU.us",
+    "feed": "HD",
+    "title": "ESPNU HD",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EspoirTV.cd",
+    "feed": "SD",
+    "title": "Espoir TV",
+    "url": "https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Esport3.es",
+    "feed": "Originals",
+    "title": "Esport3",
+    "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Esport3.es",
+    "feed": "Originals",
+    "title": "Esport3",
+    "url": "https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "eSportsMaxTV.ve",
+    "feed": "SD",
+    "title": "eSports Max TV",
+    "url": "https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EspresoTV.ua",
+    "feed": "SD",
+    "title": "Espreso TV",
+    "url": "https://dash4.antik.sk/live/test_espresso/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EspresoTV.ua",
+    "feed": "SD",
+    "title": "Espreso TV",
+    "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EspresoTV.ua",
+    "feed": "SD",
+    "title": "Espreso TV",
+    "url": "https://dash2.antik.sk/live/test_espresso/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstacionLimacheTV.cl",
+    "feed": "SD",
+    "title": "Estacion Limache TV",
+    "url": "https://v4.tustreaming.cl/limachemovil/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstacionTV.cl",
+    "feed": "SD",
+    "title": "Estacion TV",
+    "url": "https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EsteponaTelevision.es",
+    "feed": "SD",
+    "title": "Estepona Televisi\u00f3n",
+    "url": "https://cloudvideo.servers10.com:8081/8022/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaGames.us",
+    "feed": "SD",
+    "title": "Estrella Games",
+    "url": "https://estrella-games-oando.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaGames.us",
+    "feed": "SD",
+    "title": "Estrella Games",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellagames-distrotv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaGames.us",
+    "feed": "SD",
+    "title": "Estrella Games",
+    "url": "https://amg00567-amg00567c1-firetv-us-4124.playouts.now.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaGames.us",
+    "feed": "SD",
+    "title": "Estrella Games",
+    "url": "https://d3jx4o3w9313un.cloudfront.net/Estrella_Games.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaGames.us",
+    "feed": "SD",
+    "title": "Estrella Games",
+    "url": "https://estrellaa-estrella-games-vizio-yxcgo.amagi.tv/playlist/estrellaA-estrella-games-vizio/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaNews.us",
+    "feed": "SD",
+    "title": "Estrella News",
+    "url": "https://estrella-news-oando.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaNews.us",
+    "feed": "SD",
+    "title": "Estrella News",
+    "url": "https://amg00567-estrellamedia-estrellanews-distrotv-ddste.amagi.tv/playlist/amg00567-estrellamedia-estrellanews-distrotv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaNews.us",
+    "feed": "SD",
+    "title": "Estrella News",
+    "url": "https://estrellanews-glewed.amagi.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaNews.us",
+    "feed": "SD",
+    "title": "Estrella News",
+    "url": "https://estrellanews-plex.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaNews.us",
+    "feed": "SD",
+    "title": "Estrella News",
+    "url": "https://jmp2.uk/plu-60492e6d7f3f560007ab0f62.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaNews.us",
+    "feed": "SD",
+    "title": "Estrella News",
+    "url": "https://estrellanews-roku.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaNews.us",
+    "feed": "SD",
+    "title": "Estrella News",
+    "url": "https://estrellanews-samsung-us.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaNews.us",
+    "feed": "SD",
+    "title": "Estrella News",
+    "url": "https://estrellanews-vizio.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaNews.us",
+    "feed": "SD",
+    "title": "Estrella News",
+    "url": "https://estrellanews-xumo.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaTV.us",
+    "feed": "SD",
+    "title": "Estrella TV",
+    "url": "https://estrellatv-oando.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaTV.us",
+    "feed": "SD",
+    "title": "EstrellaTV",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-distrotv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaTV.us",
+    "feed": "SD",
+    "title": "Estrella TV",
+    "url": "https://estrellatv-glewed.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaTV.us",
+    "feed": "SD",
+    "title": "Estrella TV East",
+    "url": "https://estrellatv-plex.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaTV.us",
+    "feed": "SD",
+    "title": "EstrellaTV",
+    "url": "https://jmp2.uk/plu-5cf0622da00ca1e2f6fac712.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaTV.us",
+    "feed": "SD",
+    "title": "Estrella TV East",
+    "url": "https://estrellatv-roku.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaTV.us",
+    "feed": "SD",
+    "title": "Estrella TV",
+    "url": "https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaTV.us",
+    "feed": "SD",
+    "title": "Estrella TV",
+    "url": "https://estrellatv-vizio.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EstrellaTV.us",
+    "feed": "SD",
+    "title": "Estrella TV",
+    "url": "https://estrellatv-xumo.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EsTuTele.es",
+    "feed": "SD",
+    "title": "EsTuTele",
+    "url": "https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": "https://player.streamingconnect.com/"
+  },
+  {
+    "channel": "ESTV.hu",
+    "feed": "SD",
+    "title": "ESTV",
+    "url": "https://cloudfront44.lexanetwork.com:1344/relay01/HDE032.sdp/playlist.m3u8",
+    "quality": "420p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESTV.hu",
+    "feed": "SD",
+    "title": "ESTV",
+    "url": "https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESTV.tr",
+    "feed": "SD",
+    "title": "ES TV",
+    "url": "https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ESTV.us",
+    "feed": "SD",
+    "title": "ES.TV",
+    "url": "https://a-cdn.klowdtv.com/live2/estv_720p/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETB1.es",
+    "feed": "SD",
+    "title": "ETB 1",
+    "url": "https://cdn1.etbon.eus/etb1/index.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETB1On.es",
+    "feed": "HD",
+    "title": "ETB1 On",
+    "url": "https://cdn1.etbon.eus/etb1on/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETB1On.es",
+    "feed": "HD",
+    "title": "ETB1 On",
+    "url": "https://cdn1.etbon.eus/etb1on/index.mpd",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETB2.es",
+    "feed": "SD",
+    "title": "ETB 2",
+    "url": "https://cdn1.etbon.eus/etb2/index.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETB2On.es",
+    "feed": "HD",
+    "title": "ETB2 On",
+    "url": "https://cdn1.etbon.eus/etb2on/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETB2On.es",
+    "feed": "HD",
+    "title": "ETB2 On",
+    "url": "https://cdn1.etbon.eus/etb2on/index.mpd",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETBEvents1.es",
+    "feed": "SD",
+    "title": "ETB Events 1",
+    "url": "https://cdn1.etbon.eus/oc1/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EtnaEspressoChannel.it",
+    "feed": "SD",
+    "title": "Etna Espresso Channel",
+    "url": "https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "EtnoTV.ro",
+    "feed": "SD",
+    "title": "Etno TV",
+    "url": "https://hls02ns.antenaplay.ro/hls/etno-tv-sd/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETV2.ee",
+    "feed": "SD",
+    "title": "ETV2",
+    "url": "https://sb.err.ee/live/etv2.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETV.ee",
+    "feed": "SD",
+    "title": "ETV",
+    "url": "https://sb.err.ee/live/etv.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETV.gp",
+    "feed": "SD",
+    "title": "ETV",
+    "url": "https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ETV.mn",
+    "feed": "SD",
+    "title": "ETV",
+    "url": "https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "ETV.mn",
+    "feed": "SD",
+    "title": "ETV",
+    "url": "https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "ETVAndhraPradesh.in",
+    "feed": "SD",
+    "title": "ETV Andhra Pradesh",
+    "url": "https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
