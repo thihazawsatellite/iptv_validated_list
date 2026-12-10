@@ -69228,5 +69228,245 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "KhabarFast.in",
+    "feed": "SD",
+    "title": "Khabar Fast",
+    "url": "https://fta.ektv.in/live/740/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "KhabarFast.in",
+    "feed": "SD",
+    "title": "Khabar Fast",
+    "url": "https://mumt04.tangotv.in/m18aqlK4KHABARFAST/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KhabarFast.in",
+    "feed": "SD",
+    "title": "Khabar Fast",
+    "url": "https://samitaorigin.tangotv.in/KHABARFAST/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KhabrainAbhiTak.in",
+    "feed": "SD",
+    "title": "Khabrain Abhi Tak",
+    "url": "https://fta.ektv.in/live/308/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "KhabrainAbhiTak.in",
+    "feed": "SD",
+    "title": "Khabrain Abhi Tak",
+    "url": "https://mumt05.tangotv.in/87NeALx2KHABRAINABHITAK/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KhabrainAbhiTak.in",
+    "feed": "SD",
+    "title": "Khabrain Abhi Tak",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/khabreinabhitak/playlist.m3u8",
+    "quality": "396p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KhushbooBangla.in",
+    "feed": "SD",
+    "title": "Khushboo Bangla",
+    "url": "https://fta.ektv.in/live/375/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "KhushbooBangla.in",
+    "feed": "SD",
+    "title": "Khushboo Bangla",
+    "url": "https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KhushbooBangla.in",
+    "feed": "SD",
+    "title": "Khushboo Bangla",
+    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
+    "quality": "576p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KhushbooBangla.in",
+    "feed": "SD",
+    "title": "Khushboo Bangla",
+    "url": "https://cdn.pishow.tv/ott/live/1473/master.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KidoodleTV.ca",
+    "feed": "SD",
+    "title": "Kidoodle.TV",
+    "url": "https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KidsFlix.us",
+    "feed": "SD",
+    "title": "KidsFlix",
+    "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KidsMovieClub.us",
+    "feed": "SD",
+    "title": "Kids Movie Club",
+    "url": "https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KIIOLD101.us",
+    "feed": "HD",
+    "title": "KIIO-LD 10.1",
+    "url": "http://livestream.usatv.com/hls/master-iUSATVLIVENET.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KiKA.de",
+    "feed": "HD",
+    "title": "KiKA HD",
+    "url": "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KiKA.de",
+    "feed": "SD",
+    "title": "KiKA",
+    "url": "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KiKA.de",
+    "feed": "SD",
+    "title": "KiKA",
+    "url": "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Kineko.ru",
+    "feed": "SD",
+    "title": "Kineko",
+    "url": "http://185.121.1.163:8083/Kineko/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KingTV.pk",
+    "feed": "SD",
+    "title": "King TV",
+    "url": "https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "KinoBarrandov.cz",
+    "feed": "SD",
+    "title": "Kino Barrandov",
+    "url": "http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "Kinoman.ru",
+    "feed": "SD",
+    "title": "Kinoman",
+    "url": "http://185.121.1.163:8083/Kinoman/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Kinomix.ru",
+    "feed": "SD",
+    "title": "Kinomix",
+    "url": "http://93.170.254.17/Kinomiks/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Kinomix.ru",
+    "feed": "SD",
+    "title": "Kinomix",
+    "url": "http://185.121.1.163:8083/Kinomiks/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
