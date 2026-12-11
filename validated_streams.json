@@ -105040,5 +105040,485 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u041f\u0435\u0442\u0440\u043e\u043f\u0430\u0432\u043b\u043e\u0432\u0441\u043a-\u041a\u0430\u043c\u0447\u0430\u0442\u0441\u043a\u0438\u0439)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u041f\u0441\u043a\u043e\u0432)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/pskov/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0420\u043e\u0441\u0442\u043e\u0432-\u043d\u0430-\u0414\u043e\u043d\u0443)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0420\u044f\u0437\u0430\u043d\u044c)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/ryazan/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0421\u0430\u043d\u043a\u0442-\u041f\u0435\u0442\u0435\u0440\u0431\u0443\u0440\u0433)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/spb/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0421\u0430\u0440\u0430\u043d\u0441\u043a)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/saransk/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0421\u0430\u0440\u0430\u0442\u043e\u0432)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0421\u043c\u043e\u043b\u0435\u043d\u0441\u043a)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/smolensk/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0422\u0430\u043c\u0431\u043e\u0432)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/tambov/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0422\u0432\u0435\u0440\u044c)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0422\u043e\u043c\u0441\u043a)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/tomsk/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0422\u0443\u043b\u0430)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/tula/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0423\u043b\u0430\u043d-\u0423\u0434\u044d)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0425\u0430\u0431\u0430\u0440\u043e\u0432\u0441\u043a)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0427\u0435\u0431\u043e\u043a\u0441\u0430\u0440\u044b)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u0427\u0438\u0442\u0430)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u042e\u0436\u043d\u043e-\u0421\u0430\u0445\u0430\u043b\u0438\u043d\u0441\u043a)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "HD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 HD (\u042f\u043a\u0443\u0442\u0441\u043a)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus1",
+    "title": "Russia-1 +1",
+    "url": "https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus2",
+    "title": "Russia-1 +2",
+    "url": "https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus3",
+    "title": "Russia-1 +3",
+    "url": "https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus4",
+    "title": "Russia-1 +4",
+    "url": "https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus4",
+    "title": "Russia-1 +4",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/4/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus5",
+    "title": "Russia-1 +5",
+    "url": "https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus5",
+    "title": "Russia-1 +5",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/5/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus6",
+    "title": "Russia-1 +6",
+    "url": "https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus6",
+    "title": "Russia-1 +6",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/6/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus7",
+    "title": "Russia-1 +7",
+    "url": "https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus7",
+    "title": "Russia-1 +7",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/7/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus8",
+    "title": "Russia-1 +8",
+    "url": "https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus8",
+    "title": "Russia-1 +8",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus9",
+    "title": "Russia-1 +9",
+    "url": "https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "Plus9",
+    "title": "Russia-1",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "Russia-1 SD",
+    "url": "http://109.207.243.18/2/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0410\u0431\u0430\u043a\u0430\u043d)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/abakan/russia1-sd/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0410\u0434\u044b\u0433\u0435\u044f)",
+    "url": "http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0410\u043b\u0430\u043d\u0438\u044f)",
+    "url": "http://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0410\u043c\u0443\u0440)",
+    "url": "http://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0410\u043d\u0430\u0434\u044b\u0440\u044c)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia1-sd/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0411\u0430\u0440\u043d\u0430\u0443\u043b)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/barnaul/russia1-sd/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0411\u0435\u043b\u0433\u043e\u0440\u043e\u0434)",
+    "url": "http://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0411\u0440\u044f\u043d\u0441\u043a)",
+    "url": "http://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0411\u0443\u0440\u044f\u0442\u0438\u044f)",
+    "url": "http://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0412\u043b\u0430\u0434\u0438\u0432\u043e\u0441\u0442\u043e\u043a)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia1-sd/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440)",
+    "url": "http://live-gtrk.smotrim.ru/vgtrk/vladimir/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0412\u043e\u043b\u0433\u043e\u0433\u0440\u0430\u0434-\u0422\u0420\u0412)",
+    "url": "http://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0412\u043e\u043b\u043e\u0433\u0434\u0430)",
+    "url": "https://live-gtrk.smotrim.ru/vgtrk/vologda/russia1-sd/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Russia1.ru",
+    "feed": "SD",
+    "title": "\u0420\u043e\u0441\u0441\u0438\u044f 1 (\u0412\u043e\u0440\u043e\u043d\u0435\u0436)",
+    "url": "http://live-gtrk.smotrim.ru/vgtrk/voroneg/russia1-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
