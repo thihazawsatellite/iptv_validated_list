@@ -64012,5 +64012,171 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "HtMusicChannel.ro",
+    "feed": "SD",
+    "title": "H!t Music Channel",
+    "url": "http://91.235.165.117:8001/play/a01e/index.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HTSporTV.tr",
+    "feed": "SD",
+    "title": "HTSpor TV",
+    "url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HTV1HoustonTelevision.us",
+    "feed": "SD",
+    "title": "HTV 1 Houston Television",
+    "url": "https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-a/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HTV2HoustonTelevision.us",
+    "feed": "SD",
+    "title": "HTV 2 Houston Television",
+    "url": "https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-b/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HTV.us",
+    "feed": "SD",
+    "title": "HTV",
+    "url": "http://45.171.64.30:6060/play/a012/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HTV.us",
+    "feed": "SD",
+    "title": "HTV",
+    "url": "https://streaming.onnethn.com/HTV/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HTVLive.do",
+    "feed": "SD",
+    "title": "HTV Live",
+    "url": "https://stream1.28tv.online/HTVLiveCanal52/index.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HuachoPeruTV.pe",
+    "feed": "SD",
+    "title": "Huacho Peru TV",
+    "url": "https://tv.huachotv.com/stream.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HudaTV.eg",
+    "feed": "SD",
+    "title": "Huda TV",
+    "url": "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HuilaTV.co",
+    "feed": "SD",
+    "title": "Huila TV",
+    "url": "https://server.asilivehd.com:3333/live/huilatvlive.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HumTV.pk",
+    "feed": "HD",
+    "title": "Hum TV",
+    "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HumTV.pk",
+    "feed": "SD",
+    "title": "Hum TV SD",
+    "url": "https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HunanEconomyChannel.cn",
+    "feed": "SD",
+    "title": "Hunan Economy Channel",
+    "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HunanEntertainmentChannel.cn",
+    "feed": "SD",
+    "title": "Hunan Entertainment Channel",
+    "url": "http://192.151.150.154/live/hnyl.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HunanTV.cn",
+    "feed": "SD",
+    "title": "Hunan TV",
+    "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+    "quality": "2160p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HunatTV.tr",
+    "feed": "SD",
+    "title": "Hunat TV",
+    "url": "https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
   }
 ]
