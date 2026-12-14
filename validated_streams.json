@@ -60540,5 +60540,2053 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "GREATmovies.uk",
+    "feed": "UK",
+    "title": "GREAT! movies",
+    "url": "https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GREATmovies.uk",
+    "feed": "UK",
+    "title": "Great! Movies",
+    "url": "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GREATromance.uk",
+    "feed": "UK",
+    "title": "GREAT! romance",
+    "url": "https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GREATromance.uk",
+    "feed": "UK",
+    "title": "Great! Romance",
+    "url": "https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GreensboroTV.us",
+    "feed": "SD",
+    "title": "Greensboro TV (Greensboro NC)",
+    "url": "https://lin12.isilive.ca/live/greensboro/GTN/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GritXtra.us",
+    "feed": "SD",
+    "title": "Grit Xtra",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-gritxtra-tablo/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GritXtra.us",
+    "feed": "SD",
+    "title": "Grit Xtra",
+    "url": "https://pb-7k9tqpp5wqdnj.akamaized.net/Grit_Xtra_US.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GrjngoWesternMovies.de",
+    "feed": "SD",
+    "title": "Grjngo Western Movies",
+    "url": "https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GrjngoWesternMovies.de",
+    "feed": "SD",
+    "title": "Grjngo Western Movies",
+    "url": "https://amogonetworx-grjngo-3-fi.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GrjngoWesternMovies.de",
+    "feed": "SD",
+    "title": "Grjngo Western Movies",
+    "url": "https://amogonetworx-grjngo-3-lu.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GrjngoWesternMovies.de",
+    "feed": "SD",
+    "title": "Grjngo Western Movies",
+    "url": "https://amogonetworx-grjngo-3-no.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GrjngoWesternMovies.de",
+    "feed": "SD",
+    "title": "Grjngo Western Movies",
+    "url": "https://amogonetworx-grjngo-3-se.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GrjngoWesternMovies.de",
+    "feed": "SD",
+    "title": "Grjngo Western Movies",
+    "url": "https://amogonetworx-grjngo-3-gb.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GrjngoWesternMovies.de",
+    "feed": "SD",
+    "title": "Grjngo",
+    "url": "https://pb-rtme7tnh9wa6k.akamaized.net/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GroovyTV.gr",
+    "feed": "SD",
+    "title": "Groovy TV",
+    "url": "http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8",
+    "quality": "360p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Groznyj.ru",
+    "feed": "SD",
+    "title": "Groznyj",
+    "url": "https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GRPVERATV.it",
+    "feed": "SD",
+    "title": "GRP VERATV",
+    "url": "https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5_output_0.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GSMyShop.kr",
+    "feed": "SD",
+    "title": "GS My Shop",
+    "url": "https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GSShop.kr",
+    "feed": "SD",
+    "title": "GS Shop",
+    "url": "https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GSTV.in",
+    "feed": "SD",
+    "title": "GS TV",
+    "url": "https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GSTV.in",
+    "feed": "SD",
+    "title": "GS TV",
+    "url": "https://mumt05.tangotv.in/87NeALx2GSTV/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GSTV.jp",
+    "feed": "SD",
+    "title": "GSTV",
+    "url": "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCNews.in",
+    "feed": "SD",
+    "title": "GTC News",
+    "url": "https://gtc.ottlive.co.in/gtcnews/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCNews.in",
+    "feed": "SD",
+    "title": "GTC News",
+    "url": "https://gtcnews.akamaized.net/gtcnews/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCNews.in",
+    "feed": "SD",
+    "title": "GTC News",
+    "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/921cca59-daee-4f89-8c38-7ffe8de44f4c/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCPunjabi.in",
+    "feed": "SD",
+    "title": "GTC Punjabi",
+    "url": "https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCPunjabi.in",
+    "feed": "SD",
+    "title": "GTC Punjabi",
+    "url": "https://gtc-yupp.vgcdn.net/vglive-sk-254807/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCPunjabi.in",
+    "feed": "SD",
+    "title": "GTC Punjabi",
+    "url": "https://gtc.ottlive.co.in/gtcpunjabi/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCPunjabi.in",
+    "feed": "SD",
+    "title": "GTC Punjabi",
+    "url": "https://gtcpunjabi.akamaized.net/gtcpunjabi/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCPunjabi.in",
+    "feed": "SD",
+    "title": "GTC Punjabi",
+    "url": "https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCPunjabi.in",
+    "feed": "SD",
+    "title": "GTC Punjabi",
+    "url": "https://fta.ektv.in/live/772/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "GTCPunjabi.in",
+    "feed": "SD",
+    "title": "GTC Punjabi",
+    "url": "https://mumt01.tangotv.in/O5aw8Zn3GTC/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCPunjabi.in",
+    "feed": "SD",
+    "title": "GTC Punjabi",
+    "url": "https://streams.tangotv.in/GTC/ORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCPunjabi.in",
+    "feed": "UK",
+    "title": "GTC Punjabi UK",
+    "url": "https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTCPunjabi.in",
+    "feed": "US",
+    "title": "GTC Punjabi US",
+    "url": "https://neotv.ottlive.co.in/gtcpunjabiusa/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTNCanada.ca",
+    "feed": "SD",
+    "title": "GTN Canada",
+    "url": "https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8",
+    "quality": "1080i",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GTV.mn",
+    "feed": "SD",
+    "title": "Gandan TV",
+    "url": "https://cdn4.skygo.mn/live/disk1/GTV/DASH-FTA/GTV.mpd",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "GTV.mn",
+    "feed": "SD",
+    "title": "Gandan TV",
+    "url": "https://cdn4.skygo.mn/live/disk1/GTV/HLSv3-FTA/GTV.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "GuadalupeMedia.bz",
+    "feed": "SD",
+    "title": "Guadalupe Media",
+    "url": "https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuadalupeMedia.bz",
+    "feed": "SD",
+    "title": "Guadalupe Media",
+    "url": "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuadaTV.es",
+    "feed": "SD",
+    "title": "Guada TV",
+    "url": "https://cloud.streamingconnect.tv/hls/guadatv/guadatv.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuangdongTVAmerica.us",
+    "feed": "SD",
+    "title": "Guangdong TV America",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuangxiVarietyTravelChannel.cn",
+    "feed": "SD",
+    "title": "Guangxi Variety & Travel Channel",
+    "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuangzhouTV.cn",
+    "feed": "SD",
+    "title": "Guangzhou TV",
+    "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuaranteeNews.in",
+    "feed": "SD",
+    "title": "Guarantee News",
+    "url": "https://samitaorigin.tangotv.in/GAURANTEENEWS/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuardianTalkRadio.bs",
+    "feed": "SD",
+    "title": "Guardian Talk Radio",
+    "url": "https://cdn-edge1.streamcomedia.com/abr_tngr969fm/abr-tngr969fm_streams/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuaroTV.ve",
+    "feed": "SD",
+    "title": "Guaro TV",
+    "url": "https://stream.guarotv.net:3592/hybrid/play.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Guatevision.gt",
+    "feed": "SD",
+    "title": "Guatevision",
+    "url": "http://200.115.120.1:8000/play/ca066/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Guatevision.gt",
+    "feed": "SD",
+    "title": "Guatevision",
+    "url": "http://168.196.127.137:6001/play/a04m/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Guatevision.gt",
+    "feed": "SD",
+    "title": "Guatevision",
+    "url": "https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuatusoTV.cr",
+    "feed": "SD",
+    "title": "Guatuso TV",
+    "url": "https://5cf4a2c2512a2.streamlock.net/8176/8176/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuaymateTV.do",
+    "feed": "SD",
+    "title": "Guaymate TV",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/guaymatetv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GuberniaSamara.ru",
+    "feed": "SD",
+    "title": "\u0413\u0443\u0431\u0435\u0440\u043d\u0438\u044f (\u0421\u0430\u043c\u0430\u0440\u0430)",
+    "url": "http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GugakTV.kr",
+    "feed": "SD",
+    "title": "GugakTV \uad6d\uc545\ubc29\uc1a1",
+    "url": "https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GugbangTV.kr",
+    "feed": "SD",
+    "title": "Gugbang TV",
+    "url": "http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GujaratFirst.in",
+    "feed": "SD",
+    "title": "Gujarat First",
+    "url": "https://live1.ottlive.co.in/gujaratfirst/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GujaratFirst.in",
+    "feed": "SD",
+    "title": "Gujarat First",
+    "url": "https://vglivessai.akamaized.net/ptnr-lg/title-Gujarat_First_News/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bdacf79b-158c-4ddf-ac17-6fabbb9249ae/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GujaratFirst.in",
+    "feed": "SD",
+    "title": "Gujarat First",
+    "url": "https://d2gvyg6lvauoko.cloudfront.net/230226/gujaratfirst/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GujaratFirst.in",
+    "feed": "SD",
+    "title": "Gujarat First",
+    "url": "https://fta.ektv.in/live/655/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "GujaratFirst.in",
+    "feed": "SD",
+    "title": "Gujarat First",
+    "url": "https://samitaorigin.tangotv.in/GUJARATFIRST/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GulistanNews.in",
+    "feed": "SD",
+    "title": "Gulistan News",
+    "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GulistanNews.in",
+    "feed": "SD",
+    "title": "Gulistan News",
+    "url": "https://fta.ektv.in/live/427/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "Gulli.fr",
+    "feed": "SD",
+    "title": "Gulli",
+    "url": "http://99.27.51.147:8080/Gulli/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+    "referrer": null
+  },
+  {
+    "channel": "Gulli.fr",
+    "feed": "SD",
+    "title": "Gulli",
+    "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GunAZTV.az",
+    "feed": "SD",
+    "title": "GunAZ TV",
+    "url": "https://tv.gunaz.tv/hls/live.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Gunsmoke.us",
+    "feed": "SD",
+    "title": "Gunsmoke",
+    "url": "https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GurSikhSabhaTV.ca",
+    "feed": "SD",
+    "title": "GurSikh Sabha TV",
+    "url": "http://cdn12.henico.net:8080/live/gsctv/index.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GustavLinsepaudebane.se",
+    "feed": "DK",
+    "title": "Gustav & Linse p\u00e5 udebane",
+    "url": "https://jmp2.uk/plu-69c290eeed1b1f1acb446dd8.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GustoTV.ca",
+    "feed": "SD",
+    "title": "Gusto TV",
+    "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01077-gustoworldwidem-gustotvnz-samsungnz/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GustoTV.ca",
+    "feed": "SD",
+    "title": "Gusto",
+    "url": "https://amg01077-gusto-gustous-firetv.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GustoTV.ca",
+    "feed": "SD",
+    "title": "Gusto TV",
+    "url": "https://d31d5kw64c7b6i.cloudfront.net/v1/gustotv_samsung/samsungheadend_us/latest/main/hls/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GustoTV.ca",
+    "feed": "SD",
+    "title": "GustoTV",
+    "url": "https://gusto-xumo.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GVision.cl",
+    "feed": "SD",
+    "title": "GVision",
+    "url": "https://videostream.chileservidores.com:8081/tome/index.m3u8",
+    "quality": "288p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Gyandarshan.in",
+    "feed": "HD",
+    "title": "Gyandarshan HD",
+    "url": "https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Gyandarshan.in",
+    "feed": "SD",
+    "title": "Gyandarshan",
+    "url": "https://cdn.pishow.tv/ott/live/14/master.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GyongyosiTV.hu",
+    "feed": "SD",
+    "title": "Gyongyosi TV",
+    "url": "https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8",
+    "quality": "420p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GyongyosiTV.hu",
+    "feed": "SD",
+    "title": "Gy\u00f6ngy\u00f6si TV",
+    "url": "https://cloudfront41.lexanetwork.com:1344/relay02/livestream005.sdp/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "H2.bg",
+    "feed": "SD",
+    "title": "H2",
+    "url": "http://213.91.179.28:8000/play/a03r",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+    "referrer": null
+  },
+  {
+    "channel": "Haarlem105TV.nl",
+    "feed": "SD",
+    "title": "Haarlem105 RTV",
+    "url": "https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Haber61TV.tr",
+    "feed": "SD",
+    "title": "Haber61 TV",
+    "url": "https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Haber61TV.tr",
+    "feed": "SD",
+    "title": "Haber61 TV",
+    "url": "https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HaberGlobal.tr",
+    "feed": "SD",
+    "title": "Haber Global",
+    "url": "https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HaberturkTV.tr",
+    "feed": "SD",
+    "title": "Habert\u00fcrk TV",
+    "url": "https://tv.ensonhaber.com/haberturk/haberturk.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HaGiangTV.vn",
+    "feed": "SD",
+    "title": "Ha Giang TV",
+    "url": "https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HAHATV.sk",
+    "feed": "SD",
+    "title": "HAHA TV",
+    "url": "https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HainaVision.do",
+    "feed": "SD",
+    "title": "Haina Vision",
+    "url": "https://cdn.streamingcpanel.com:3447/live/hainavisionlive.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HaitiNewsChannel.ht",
+    "feed": "SD",
+    "title": "Haiti News Channel",
+    "url": "https://cdn.haititivi.com/website/haitinews/index.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HalabTodayTV.sy",
+    "feed": "SD",
+    "title": "Halab Today TV",
+    "url": "https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HalabTodayTV.sy",
+    "feed": "SD",
+    "title": "Halab Today TV",
+    "url": "https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HalaLondon.uk",
+    "feed": "SD",
+    "title": "Hala London",
+    "url": "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HalalTV.th",
+    "feed": "SD",
+    "title": "Halal TV",
+    "url": "https://vdo.plathong.net/Halaltv/Halaltv/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HalaTV.il",
+    "feed": "SD",
+    "title": "Hala TV",
+    "url": "https://stream.panet.com/edge/halaTV/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HalkTV.tr",
+    "feed": "SD",
+    "title": "Halk TV",
+    "url": "https://halktv-live.daioncdn.net/halktv/halktv.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HallmarkMoviesMore.us",
+    "feed": "SD",
+    "title": "Hallmark Movies & More",
+    "url": "https://jmp2.uk/plu-628e685ba3811100070551a8.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HallmarkMoviesMore.us",
+    "feed": "SD",
+    "title": "Hallmark Movies & More",
+    "url": "https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HallmarkMystery.us",
+    "feed": "East",
+    "title": "Hallmark Mystery",
+    "url": "http://41.205.93.154/HALLMARK/index.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HamaikaTelebista.es",
+    "feed": "SD",
+    "title": "Hamaika Telebista",
+    "url": "https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HamdardTV.ca",
+    "feed": "SD",
+    "title": "Hamdard TV",
+    "url": "https://tv.hamdardtv.com/hamdard/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HANDICAPTV.fr",
+    "feed": "SD",
+    "title": "HANDICAP TV France",
+    "url": "https://srv.webtvmanager.fr:3697/stream/play.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Handystar.de",
+    "feed": "SD",
+    "title": "Handystar",
+    "url": "https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8",
+    "quality": "404p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HappyChannel.ro",
+    "feed": "HD",
+    "title": "Happy Channel HD",
+    "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8",
+    "quality": "1080i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HappyDays.us",
+    "feed": "CA",
+    "title": "Happy Days",
+    "url": "https://jmp2.uk/plu-62e917b5e354cf0007b97a67.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HappyDays.us",
+    "feed": "SD",
+    "title": "Happy Days",
+    "url": "https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HappyKids.us",
+    "feed": "SD",
+    "title": "HappyKids",
+    "url": "https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HappyKids.us",
+    "feed": "SD",
+    "title": "HappyKids",
+    "url": "https://dil9xdvretp0f.cloudfront.net/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HappyRadioTV.ua",
+    "feed": "HD",
+    "title": "Happy Radio TV",
+    "url": "https://tv.mediacp.eu:8081/happyradio/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HareKrsnaTV.in",
+    "feed": "SD",
+    "title": "Hare Krsna TV",
+    "url": "https://hktv.harekrsnatv.com/HKTV/HKWebApp/manifest.mpd",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HareKrsnaTV.in",
+    "feed": "SD",
+    "title": "Hare Krsna TV",
+    "url": "https://airtelapp.shemaroo.com/harekrsnatv/smil:harekrsnatvadp.smil/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HareKrsnaTV.in",
+    "feed": "SD",
+    "title": "Hare Krsna TV",
+    "url": "https://yuppparoriglin.akamaized.net/181224/smil:harekrishna.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HareKrsnaTV.in",
+    "feed": "SD",
+    "title": "Hare Krsna TV",
+    "url": "https://fta.ektv.in/live/259/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "HareKrsnaTV.in",
+    "feed": "SD",
+    "title": "Hare Krsna TV",
+    "url": "https://fta.ektv.in/live/617/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "HareKrsnaTV.in",
+    "feed": "SD",
+    "title": "Hare Krsna TV",
+    "url": "https://mumt05.tangotv.in/87NeALx2HAREKRSNA/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HarKhabar.in",
+    "feed": "SD",
+    "title": "Har Khabar",
+    "url": "https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HarmonyGospelMusicTV.us",
+    "feed": "SD",
+    "title": "Harmony Gospel Music TV",
+    "url": "https://tgn.bozztv.com/watc57/watc57-harmony/watc57-harmony/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HarvestTV.in",
+    "feed": "SD",
+    "title": "Harvest TV",
+    "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HarvestTV.in",
+    "feed": "SD",
+    "title": "Harvest TV",
+    "url": "https://samitaorigin.tangotv.in/HARVESTTV24X7/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HarvestTVKeralam.in",
+    "feed": "SD",
+    "title": "Harvest TV Keralam",
+    "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5c349fdd2.sdp/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HasbroLegends.us",
+    "feed": "SD",
+    "title": "Hasbro Legends",
+    "url": "https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HatoDelYaqueTV.do",
+    "feed": "HD",
+    "title": "Hato Del Yaque TV",
+    "url": "https://streamunoapp.com:3739/live/hatodelyaquetvlive.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HauntTV.ca",
+    "feed": "CA",
+    "title": "HauntTV CA",
+    "url": "https://jmp2.uk/plu-63934c218ef524000757b122.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HauntTV.ca",
+    "feed": "SD",
+    "title": "Haunt TV",
+    "url": "https://amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv/playlist/amg01446-blueantmediacan-haunttvaussam-samsungau/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HauntTV.ca",
+    "feed": "SD",
+    "title": "Haunt TV",
+    "url": "https://blueantmediacanada-haunttv-samsungca.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HauntTV.ca",
+    "feed": "SD",
+    "title": "Haunt TV",
+    "url": "https://amg01446-blueantmediacan-haunttvaus-samsungnz-xo5xf.amagi.tv/playlist/amg01446-blueantmediacan-haunttvaus-samsungnz/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HauntTV.ca",
+    "feed": "SD",
+    "title": "Haunt TV",
+    "url": "https://jmp2.uk/plu-6319f06067a3ee000708af95.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HauntTV.ca",
+    "feed": "SD",
+    "title": "Haunt TV",
+    "url": "https://bamcahaunttvrakuten.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HauntTV.ca",
+    "feed": "SD",
+    "title": "Haunt TV",
+    "url": "https://d1ak5jijks54h1.cloudfront.net/Haunt_TV.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HauntTV.ca",
+    "feed": "SD",
+    "title": "Haunt TV",
+    "url": "https://amg00346-vizioinc-haunttvus-vizio-vizious-gczvd.amagi.tv/playlist/amg00346-vizioinc-haunttvus-vizio-vizious/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBCUGOSports.us",
+    "feed": "SD",
+    "title": "HBCU-GO Sports",
+    "url": "https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO2.cz",
+    "feed": "SD",
+    "title": "HBO 2",
+    "url": "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO2.pl",
+    "feed": "SD",
+    "title": "HBO 2",
+    "url": "http://185.227.34.179:8080/hbo-2-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO2.ro",
+    "feed": "SD",
+    "title": "HBO 2",
+    "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO2CentralEurope.hu",
+    "feed": "HD",
+    "title": "HBO 2 Central Europe HD",
+    "url": "http://141.94.193.53/HBO2_HD/index.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO2LatinAmerica.us",
+    "feed": "HD",
+    "title": "HBO 2 Latin America HD",
+    "url": "http://45.171.64.30:6060/play/a00i/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO2LatinAmerica.us",
+    "feed": "HD",
+    "title": "HBO 2 Latin America HD",
+    "url": "https://cdnbarinas.tvzamora.com/hbo2/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "HBO3.cz",
+    "feed": "SD",
+    "title": "HBO 3",
+    "url": "http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO3.pl",
+    "feed": "SD",
+    "title": "HBO 3",
+    "url": "http://185.227.34.179:8080/hbo-3-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO3.ro",
+    "feed": "SD",
+    "title": "HBO 3",
+    "url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO3CentralEurope.hu",
+    "feed": "HD",
+    "title": "HBO 3 Central Europe HD",
+    "url": "http://141.94.193.53/HBO3_HD/index.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO.cz",
+    "feed": "SD",
+    "title": "HBO",
+    "url": "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBO.ro",
+    "feed": "SD",
+    "title": "HBO",
+    "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBOAsia.sg",
+    "feed": "SD",
+    "title": "HBO Asia SD",
+    "url": "https://tinyurl.com/yn3d3rmd",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBOCentralEurope.hu",
+    "feed": "HD",
+    "title": "HBO Central Europe HD",
+    "url": "http://141.94.193.53/HBO_HD/index.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBOFamilyLatinAmerica.us",
+    "feed": "HD",
+    "title": "HBO Family Latin America HD",
+    "url": "https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "HBOFamilyLatinAmerica.us",
+    "feed": "SD",
+    "title": "HBO Family Latin America",
+    "url": "http://45.171.64.30:6060/play/a00k/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBOLatinAmerica.us",
+    "feed": "HD",
+    "title": "HBO Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "HBOLatinAmerica.us",
+    "feed": "SD",
+    "title": "HBO Latin America",
+    "url": "https://streaming.onnethn.com/HBO/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+    "referrer": null
+  },
+  {
+    "channel": "HBOPlusLatinAmerica.us",
+    "feed": "SD",
+    "title": "HBO+ Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/hbomas/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "HBOPopLatinAmerica.us",
+    "feed": "SD",
+    "title": "HBO Pop Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/hbopop/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "HBOSignatureLatinAmerica.us",
+    "feed": "SD",
+    "title": "HBO Signature Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "HBOXtremeLatinAmerica.us",
+    "feed": "SD",
+    "title": "HBO Xtreme Latin America",
+    "url": "http://181.78.61.202:8000/play/a02a",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HBOXtremeLatinAmerica.us",
+    "feed": "SD",
+    "title": "HBO Xtreme Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "HD365TV.ro",
+    "feed": "SD",
+    "title": "HD365 TV",
+    "url": "https://s2.netstreaming.eu/hd365.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HeadlinesTripura.in",
+    "feed": "SD",
+    "title": "Headlines Tripura",
+    "url": "https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Heartland.us",
+    "feed": "Eastern",
+    "title": "Heartland",
+    "url": "https://2-fss-2.streamhoster.com/pl_120/201950-2724904-1/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Heartland.us",
+    "feed": "Eastern",
+    "title": "Heartland",
+    "url": "https://freecast-lukentvlive.vgcdn.net/out/v1/ef4c45af299c46aaabc3f8713f92f163/index.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Heartland.us",
+    "feed": "Eastern",
+    "title": "Heartland",
+    "url": "https://amg00353-amg00353c68-vizio-us-9821.playouts.now.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Heartland.us",
+    "feed": "Web",
+    "title": "Heartland",
+    "url": "https://jmp2.uk/plu-61f07513227feb00073ee6bc.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HeartRadioAruba.aw",
+    "feed": "SD",
+    "title": "Heart Radio Aruba",
+    "url": "https://live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HebeiTV.cn",
+    "feed": "SD",
+    "title": "Hebei TV",
+    "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+    "quality": "2160p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HebeiTV.cn",
+    "feed": "SD",
+    "title": "Hebei TV",
+    "url": "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
+    "quality": "540p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HebiNewsChannel.cn",
+    "feed": "SD",
+    "title": "\u9e64\u58c1\u65b0\u95fb\u7efc\u5408",
+    "url": "http://pili-live-hls.hebitv.com/hebi/hebi.m3u8",
+    "quality": "480p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HebronTV.in",
+    "feed": "SD",
+    "title": "Hebron TV",
+    "url": "https://account20.livebox.co.in/charleshls/live.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HechosEcuador.ec",
+    "feed": "SD",
+    "title": "Hechos Ecuador",
+    "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Heleneetlesgarcons.us",
+    "feed": "France",
+    "title": "H\u00e9l\u00e8ne et les gar\u00e7ons",
+    "url": "https://jmp2.uk/plu-604f8de01b479400078fb1e7.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HellenicTV.uk",
+    "feed": "SD",
+    "title": "Hellenic TV",
+    "url": "https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HellsKitchen.us",
+    "feed": "UK",
+    "title": "Hell's Kitchen",
+    "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HellsKitchen.us",
+    "feed": "UK",
+    "title": "Hell's Kitchen",
+    "url": "https://jmp2.uk/plu-644257fe7cb4b100081ed874.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HellsKitchen.us",
+    "feed": "UK",
+    "title": "Hell's Kitchen",
+    "url": "https://jmp2.uk/plu-61c194ff6f23a7000780073a.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HellsKitchen.us",
+    "feed": "UK",
+    "title": "Hell's Kitchen",
+    "url": "https://jmp2.uk/plu-664f0ddbf78a8500092dcffa.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HellsKitchen.us",
+    "feed": "UK",
+    "title": "Hell's Kitchen",
+    "url": "https://jmp2.uk/plu-62022f7b9fcc3800076f8c26.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HellsKitchen.us",
+    "feed": "UK",
+    "title": "Hell's Kitchen",
+    "url": "https://jmp2.uk/plu-61c1871dac860c0007684974.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HellsKitchen.us",
+    "feed": "UK",
+    "title": "Hell's Kitchen",
+    "url": "https://jmp2.uk/plu-5e6f38792075160007d85823.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HellsKitchen.us",
+    "feed": "UK",
+    "title": "Hell's Kitchen",
+    "url": "https://itv-hellskitchen-rakuten.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HellsKitchen.us",
+    "feed": "UK",
+    "title": "Hell's Kitchen",
+    "url": "https://pb-lf7eocnc8ua2e.akamaized.net/Hells_Kitchen_SONO10.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HermanasMirabalTV.do",
+    "feed": "SD",
+    "title": "Hermanas Mirabal TV",
+    "url": "https://fox.hostlagarto.com:8081/hmtv/index.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Hero.fi",
+    "feed": "SD",
+    "title": "Hero",
+    "url": "https://live-fi.tvkaista.net/hero/live.m3u8?hd=true",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HerSphere.us",
+    "feed": "SD",
+    "title": "HerSphere",
+    "url": "https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HeviziTV.hu",
+    "feed": "SD",
+    "title": "H\u00e9v\u00edzi TV",
+    "url": "https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HeyArnold.us",
+    "feed": "LatAm",
+    "title": "Hey Arnold!",
+    "url": "https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HGTV.cz",
+    "feed": "SD",
+    "title": "HGTV",
+    "url": "http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HGTV.hu",
+    "feed": "SD",
+    "title": "HGTV",
+    "url": "http://88.212.7.14/live/hgtv_hun/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HGTV.it",
+    "feed": "SD",
+    "title": "HGTV",
+    "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HGTV.nz",
+    "feed": "SD",
+    "title": "HGTV",
+    "url": "https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HGTV.ro",
+    "feed": "SD",
+    "title": "HGTV",
+    "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HGTVLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "HGTV Latin America",
+    "url": "https://streaming.onnethn.com/HGTV/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HGTVLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "HGTV Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/hgtv/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HGTVLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "HGTV Latin America",
+    "url": "http://38.250.174.39:8199/play/a02w/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Hidabroot.il",
+    "feed": "SD",
+    "title": "Hidabroot",
+    "url": "https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HiDost.in",
+    "feed": "SD",
+    "title": "Hi Dost!",
+    "url": "https://fta.ektv.in/live/713/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "HiDost.in",
+    "feed": "SD",
+    "title": "Hi Dost!",
+    "url": "https://samitaorigin.tangotv.in/HIDOST/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HiDost.in",
+    "feed": "SD",
+    "title": "Hi Dost!",
+    "url": "https://cdn.pishow.tv/ott/live/224/master.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HighNews.in",
+    "feed": "SD",
+    "title": "High News",
+    "url": "https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8",
+    "quality": "480p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HighTV.gr",
+    "feed": "SD",
+    "title": "High TV",
+    "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HighVisionTV.us",
+    "feed": "SD",
+    "title": "High Vision",
+    "url": "https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HighwaytoHeaven.us",
+    "feed": "UK",
+    "title": "Highway to Heaven",
+    "url": "https://jmp2.uk/plu-68bff9a63efb41cd97562e46.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HighwaytoHeaven.us",
+    "feed": "UK",
+    "title": "Highway to Heaven",
+    "url": "https://jmp2.uk/plu-68c014ee337652ee75dab43b.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HighwaytoHeaven.us",
+    "feed": "UK",
+    "title": "Highway to Heaven",
+    "url": "https://jmp2.uk/plu-68c015dc6523408b14f54dee.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "HighwaytoHeaven.us",
+    "feed": "UK",
+    "title": "Highway to Heaven",
+    "url": "https://jmp2.uk/plu-6081738748d3200007afb24b.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
