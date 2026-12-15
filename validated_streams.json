@@ -121986,5 +121986,255 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "TNews.in",
+    "feed": "SD",
+    "title": "T News",
+    "url": "https://yuppnimresmum.akamaized.net/120723/smil:tnews.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNews.in",
+    "feed": "SD",
+    "title": "T News",
+    "url": "https://cdn.pishow.tv/ott/live/385/master.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNICanal51.do",
+    "feed": "SD",
+    "title": "TNI Canal51",
+    "url": "https://ss2.tvrdomi.com:1936/nuevaisabelatv/nuevaisabelatv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNPNews.in",
+    "feed": "SD",
+    "title": "TNP News",
+    "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNPNews.in",
+    "feed": "SD",
+    "title": "TNP News",
+    "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNT4.ru",
+    "feed": "SD",
+    "title": "\u0422\u041d\u04224",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8",
+    "quality": "450p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer",
+    "referrer": null
+  },
+  {
+    "channel": "TNT.ru",
+    "feed": "SD",
+    "title": "TNT",
+    "url": "https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNT.ru",
+    "feed": "SD",
+    "title": "\u0422\u041d\u0422",
+    "url": "https://streaming.televizor-24-tochka.ru/live/38.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNT.ru",
+    "feed": "SD",
+    "title": "\u0422\u041d\u0422",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8",
+    "quality": "540p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": "WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer",
+    "referrer": null
+  },
+  {
+    "channel": "TNT.us",
+    "feed": "East",
+    "title": "TNT",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNT.us",
+    "feed": "West",
+    "title": "TNT West",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTLatinAmerica.us",
+    "feed": "Brazil",
+    "title": "TNT Latin America Brazil",
+    "url": "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTLatinAmerica.us",
+    "feed": "Center",
+    "title": "TNT Latin America",
+    "url": "http://45.171.64.30:6060/play/a03i/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTLatinAmerica.us",
+    "feed": "Colombia",
+    "title": "TNT Latin America Colombia",
+    "url": "http://181.78.211.244:8005/play/a09g/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTLatinAmerica.us",
+    "feed": "Pacific",
+    "title": "TNT Latin America Pacific",
+    "url": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTLatinAmerica.us",
+    "feed": "Pacific",
+    "title": "TNT Latin America Pacific",
+    "url": "http://38.250.174.39:8199/play/a03b/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTNovelas.us",
+    "feed": "Brazil",
+    "title": "TNT Novelas Brazil",
+    "url": "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTNovelas.us",
+    "feed": "ColombiaHD",
+    "title": "TNT Novelas ColombiaHD",
+    "url": "http://181.78.79.131:8000/play/a0na",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTNovelas.us",
+    "feed": "Panregional",
+    "title": "TNT Novelas",
+    "url": "http://190.93.224.42/TNT-NOVELAS/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTNovelas.us",
+    "feed": "Panregional",
+    "title": "TNT Novelas",
+    "url": "http://38.250.174.39:8199/play/a01k/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTSeriesLatinAmerica.us",
+    "feed": "Brazil",
+    "title": "TNT Series Latin America Brazil",
+    "url": "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTSeriesLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "TNT Series Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/tntseries/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTSports.ar",
+    "feed": "HD",
+    "title": "TNT Sports",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "TNTSports.ar",
+    "feed": "SD",
+    "title": "TNT Sports SD",
+    "url": "http://181.78.79.131:8000/play/a0mo",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
