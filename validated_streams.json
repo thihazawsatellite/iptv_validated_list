@@ -49396,5 +49396,337 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "DiscoveryChannelLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "Discovery Channel Latin America",
+    "url": "http://45.171.64.30:6060/play/a032/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryChannelLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "Discovery Channel Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryChannelLatinAmerica.us",
+    "feed": "South",
+    "title": "Discovery Channel Latin America South",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryChannelMiddleEastAfrica.us",
+    "feed": "SD",
+    "title": "Discovery Channel Middle East & Africa",
+    "url": "http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryFamilyMiddleEast.us",
+    "feed": "SD",
+    "title": "Discovery Family Middle East",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryHomeHealthLatinAmerica.mx",
+    "feed": "Panregional",
+    "title": "Discovery Home & Health Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/homehealth/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryHomeHealthLatinAmerica.mx",
+    "feed": "South",
+    "title": "Discovery Home & Health Latin America South",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryKidsLatinAmerica.us",
+    "feed": "Brazil",
+    "title": "Discovery Kids Latin America Brazil",
+    "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryKidsLatinAmerica.us",
+    "feed": "Chile",
+    "title": "Discovery Kids Latin America Chile",
+    "url": "http://38.224.231.176:8000/play/a01j/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryKidsLatinAmerica.us",
+    "feed": "Colombia",
+    "title": "Discovery Kids Latin America Colombia",
+    "url": "http://38.134.250.110:8000/play/a003/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryKidsLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "Discovery Kids Latin America",
+    "url": "http://181.224.200.5:2277/play/a00o/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryKidsLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "Discovery Kids Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryScienceLatinAmerica.us",
+    "feed": "SD",
+    "title": "Discovery Science Latin America",
+    "url": "http://45.171.64.30:6060/play/a007/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryScienceLatinAmerica.us",
+    "feed": "SD",
+    "title": "Discovery Science Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/dscience/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryTheaterLatinAmerica.us",
+    "feed": "SD",
+    "title": "Discovery Theater Latin America",
+    "url": "http://181.224.200.5:2277/play/a0bj/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryTurbo.it",
+    "feed": "SD",
+    "title": "Discovery Turbo",
+    "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryTurbo.us",
+    "feed": "SD",
+    "title": "Discovery Turbo",
+    "url": "http://41.205.93.154/ESPNNEWS/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryTurbo.us",
+    "feed": "SD",
+    "title": "Discovery Turbo",
+    "url": "https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryTurboLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "Discovery Turbo Latin America",
+    "url": "http://38.134.250.110:8000/play/a01y/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryTurboLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "Discovery Turbo Latin America",
+    "url": "https://cdnbarinas.tvzamora.com/dturbo/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryWorld.us",
+    "feed": "LatinAmerica",
+    "title": "Discovery World",
+    "url": "http://168.196.127.137:6001/play/a097/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DiscoveryWorld.us",
+    "feed": "LatinAmerica",
+    "title": "Discovery World",
+    "url": "http://38.250.174.39:8199/play/a01i/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DishaTV.in",
+    "feed": "SD",
+    "title": "Disha TV",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8",
+    "quality": "396p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DismarRadioTV.py",
+    "feed": "SD",
+    "title": "Dismar Radio TV",
+    "url": "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DisneyChannel.be",
+    "feed": "SD",
+    "title": "Disney Channel",
+    "url": "http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DisneyChannel.bg",
+    "feed": "SD",
+    "title": "Disney Channel",
+    "url": "http://87.120.179.187:8000/play/a010",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DisneyChannel.bg",
+    "feed": "SD",
+    "title": "Disney Channel",
+    "url": "http://213.91.179.28:8000/play/a059",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+    "referrer": null
+  },
+  {
+    "channel": "DisneyChannel.cz",
+    "feed": "SD",
+    "title": "Disney Channel",
+    "url": "http://88.212.15.50/live/test_disney/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DisneyChannel.fr",
+    "feed": "SD",
+    "title": "Disney Channel",
+    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DisneyChannel.hu",
+    "feed": "SD",
+    "title": "Disney Channel",
+    "url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "DisneyChannel.pl",
+    "feed": "HD",
+    "title": "Disney Channel HD",
+    "url": "http://185.227.34.179:8080/disney-channel-hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DisneyChannel.ro",
+    "feed": "SD",
+    "title": "Disney Channel",
+    "url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "DisneyChannelEMEA.uk",
+    "feed": "SD",
+    "title": "Disney Channel EMEA",
+    "url": "http://5.57.74.130/Disney/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
