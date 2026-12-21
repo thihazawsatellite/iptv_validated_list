@@ -74031,5 +74031,327 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "LivingIndiaNews.in",
+    "feed": "SD",
+    "title": "Living India News",
+    "url": "https://stream.ottlive.co.in/livingindia/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LivingIndiaNews.in",
+    "feed": "SD",
+    "title": "Living India News",
+    "url": "https://cdn.pishow.tv/ott/live/324/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LixdofTV.gh",
+    "feed": "SD",
+    "title": "Lixdof TV",
+    "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Lke.br",
+    "feed": "SD",
+    "title": "L!ke",
+    "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LLBNHisWord.us",
+    "feed": "SD",
+    "title": "Lighting Lives Blessing Nations His Word (LLBN)",
+    "url": "https://brightstar-hisword-pull-secure.akamaized.net/brightstarhisword/stream.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LN24SA.za",
+    "feed": "SD",
+    "title": "LN24SA",
+    "url": "https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LN247.ng",
+    "feed": "SD",
+    "title": "LN247",
+    "url": "https://vcpout-lw-wdc-01-sp.ceflixcdn.com/ln247/stream6/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Loading.br",
+    "feed": "SD",
+    "title": "Loading",
+    "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LoboTV.mx",
+    "feed": "SD",
+    "title": "Lobo TV",
+    "url": "https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Localish.us",
+    "feed": "SD",
+    "title": "Localish",
+    "url": "https://dnmfq3sh1jipj.cloudfront.net/DisneyLocalish.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LocalNow.us",
+    "feed": "SD",
+    "title": "Local Now",
+    "url": "https://localnow-vizio.amagi.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Logi.il",
+    "feed": "SD",
+    "title": "Logi",
+    "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LogoPlutoTV.us",
+    "feed": "SD",
+    "title": "Logo Pluto TV",
+    "url": "https://jmp2.uk/plu-5ce5a8954311f992edbe1da2.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LogosTV.us",
+    "feed": "SD",
+    "title": "Logos TV",
+    "url": "https://5a8308add0b31.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LogosTV.us",
+    "feed": "SD",
+    "title": "Logos TV",
+    "url": "https://597f64b67707a.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LogosTVEnglish.us",
+    "feed": "SD",
+    "title": "Logos TV English",
+    "url": "https://5aafcc5de91f1.streamlock.net/logoschannel.com/logoseng/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LogosTVKids.es",
+    "feed": "SD",
+    "title": "Logos TV Kids",
+    "url": "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LokmatBharat.in",
+    "feed": "SD",
+    "title": "Lokmat Bharat",
+    "url": "https://stream.ottlive.co.in/lokmatbharat/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LokshahiNews.in",
+    "feed": "SD",
+    "title": "Lokshahi News",
+    "url": "https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LombardiaTV.it",
+    "feed": "SD",
+    "title": "Lombardia TV",
+    "url": "https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LoneStar.us",
+    "feed": "SD",
+    "title": "Lone Star",
+    "url": "https://lonestar-rakuten.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LoneStar.us",
+    "feed": "US",
+    "title": "Lone Star",
+    "url": "https://cineverse.g-mana.live/media/901011e7-9149-48cb-aabc-9218760e54fe/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LONTV.nl",
+    "feed": "SD",
+    "title": "LON TV",
+    "url": "https://streamingserver02.omroepnuenen.nl/lon/lonweb/chunklist_w1463772894.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LookThoongTV.la",
+    "feed": "SD",
+    "title": "Look Thoong TV",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/lookthoongtv.sdp/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LoretoTV.ec",
+    "feed": "SD",
+    "title": "Loreto TV",
+    "url": "https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LosAngelesTVRadio.py",
+    "feed": "SD",
+    "title": "Los Angeles TV Radio",
+    "url": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LosarchivosdelFBI.us",
+    "feed": "Spain",
+    "title": "Los archivos del FBI",
+    "url": "https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LosAsesinatosdeMidsomer.us",
+    "feed": "Spain",
+    "title": "Los Asesinatos de Midsomer",
+    "url": "https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LosSantosTV.cr",
+    "feed": "SD",
+    "title": "Los Santos TV",
+    "url": "https://tiquiciatv.com/hls/lstv.m3u8",
+    "quality": "1080i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": "https://lossantostv.com"
+  },
+  {
+    "channel": "LosSantosTV.cr",
+    "feed": "SD",
+    "title": "Los Santos TV",
+    "url": "https://lstv.duckdns.org:449/hls/lstv.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "LotteHomeShopping.kr",
+    "feed": "SD",
+    "title": "Lotte Home Shopping",
+    "url": "https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
