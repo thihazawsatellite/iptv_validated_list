@@ -1728,5 +1728,275 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray Music For Focus",
+    "url": "https://lotus.stingray.com/manifest/ose-814ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray Nostalgie",
+    "url": "https://lotus.stingray.com/manifest/ose-014ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray Peaceful Piano",
+    "url": "https://lotus.stingray.com/manifest/ose-807ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray Pop Mexicano 80s",
+    "url": "https://lotus.stingray.com/manifest/ose-218ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray Reggaeton",
+    "url": "https://lotus.stingray.com/manifest/ose-176ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray Soccer Anthems",
+    "url": "https://lotus.stingray.com/manifest/ose-347ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray Soft Hits",
+    "url": "https://lotus.stingray.com/manifest/ose-237ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray Souvenirs",
+    "url": "https://lotus.stingray.com/manifest/ose-012ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray Thai Pop",
+    "url": "https://lotus.stingray.com/manifest/ose-314ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray TikTok Radio",
+    "url": "https://lotus.stingray.com/manifest/ose-185ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Stingray Y2K",
+    "url": "https://lotus.stingray.com/manifest/ose-232ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u4e0a\u865e1\u65b0\u95fb\u7efc\u5408",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u4e0a\u865e3\u65b0\u5546\u90fd",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u4e0a\u865e\u7d93\u6fdf\u6587\u5316",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u4e4b\u6c5f\u7eaa\u5f55",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u4f59\u59da\u59da\u6c5f\u6587\u5316",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u4f59\u59da\u65b0\u95fb\u7efc\u5408",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u5174\u9686\u7efc\u5408",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u519c\u5b89\u65b0\u95fb\u7efc\u5408",
+    "url": "https://stream2.jlntv.cn/naxw/sd/live.m3u8",
+    "quality": null,
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u524d\u90ed\u7efc\u5408",
+    "url": "https://stream2.jlntv.cn/qg/sd/live.m3u8",
+    "quality": null,
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u5409\u6797\u5e02\u65b0\u95fb\u7efc\u5408",
+    "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8",
+    "quality": null,
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u56db\u5ddd \u2160 \u5df4\u4e2d\u7efc\u5408\u53f0",
+    "url": "http://30814.hlsplay.aodianyun.com/lms_30814/tv_channel_246.flv",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u56db\u5e73\u65b0\u95fb\u7efc\u5408",
+    "url": "https://stream2.jlntv.cn/sptv/sd/live.m3u8",
+    "quality": null,
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u5d4a\u5dde\u7efc\u5408",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "\u5ef6\u8fb9\u65b0\u95fb\u7efc\u5408",
+    "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
+    "quality": null,
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
   }
 ]
