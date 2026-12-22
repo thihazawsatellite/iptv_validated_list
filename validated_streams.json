@@ -112143,5 +112143,341 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "SkyCinemaComedy.it",
+    "feed": "SD",
+    "title": "Sky Cinema Comedy",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyCinemaDrama.it",
+    "feed": "SD",
+    "title": "Sky Cinema Drama",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyCrime.it",
+    "feed": "HD",
+    "title": "Sky Crime",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyDocumentaries.it",
+    "feed": "SD",
+    "title": "Sky Documentaries",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyFolkTV.mk",
+    "feed": "SD",
+    "title": "Sky Folk TV",
+    "url": "https://eu.live.skyfolk.mk/live.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyFolkTV.mk",
+    "feed": "SD",
+    "title": "Sky Folk TV",
+    "url": "https://skyfolk.mk/live.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyInvestigation.it",
+    "feed": "SD",
+    "title": "Sky Investigation",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyKids.uk",
+    "feed": "SD",
+    "title": "Sky Kids",
+    "url": "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyNews.ie",
+    "feed": "SD",
+    "title": "Sky News",
+    "url": "https://dash4.antik.sk/live/test_skynews/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyNewsArabia.ae",
+    "feed": "HD",
+    "title": "Sky News Arabia",
+    "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyNewsArabia.ae",
+    "feed": "SD",
+    "title": "Sky News Arabia",
+    "url": "https://stream.skynewsarabia.com/ott/ott.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyNewsArabia.ae",
+    "feed": "SD",
+    "title": "Sky News Arabia",
+    "url": "https://stream.skynewsarabia.com/hls/sna.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyNewsArabiaVertical.ae",
+    "feed": "HD",
+    "title": "Sky News Arabia Vertical",
+    "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyNewsArabiaVertical.ae",
+    "feed": "SD",
+    "title": "Sky News Arabia (Portrait)",
+    "url": "https://stream.skynewsarabia.com/vertical/vertical.m3u8",
+    "quality": "1280p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyNewsExtra1.au",
+    "feed": "SD",
+    "title": "Sky News Extra 1",
+    "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8",
+    "quality": "540p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyNewsExtra2.au",
+    "feed": "SD",
+    "title": "Sky News Extra 2",
+    "url": "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8",
+    "quality": "540p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyNewsExtra3.au",
+    "feed": "SD",
+    "title": "Sky News Extra 3",
+    "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyPrimafila1.it",
+    "feed": "SD",
+    "title": "Sky Primafila 1",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyPrimafila2.it",
+    "feed": "SD",
+    "title": "Sky Primafila 2",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyPrimafila4.it",
+    "feed": "SD",
+    "title": "Sky Primafila 4",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyPrimafila5.it",
+    "feed": "SD",
+    "title": "Sky Primafila 5",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyPrimafila10.it",
+    "feed": "SD",
+    "title": "Sky Primafila 10",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyPrimafila16.it",
+    "feed": "SD",
+    "title": "Sky Primafila 16",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyPrimafila18.it",
+    "feed": "SD",
+    "title": "Sky Primafila 18",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyRacing1.au",
+    "feed": "SD",
+    "title": "Sky Racing 1",
+    "url": "https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkySerie.it",
+    "feed": "SD",
+    "title": "Sky Serie",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyShowtime1.ro",
+    "feed": "HD",
+    "title": "SkyShowtime 1",
+    "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkyShowtime2.ro",
+    "feed": "HD",
+    "title": "SkyShowtime 2",
+    "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkySportMax.it",
+    "feed": "SD",
+    "title": "Sky Sport Max",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkySportMotoGP.it",
+    "feed": "SD",
+    "title": "Sky Sport Moto GP",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkySportTennis.it",
+    "feed": "SD",
+    "title": "Sky Sport Tennis",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SkySportTennis.it",
+    "feed": "SD",
+    "title": "Sky Sport Tennis",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
