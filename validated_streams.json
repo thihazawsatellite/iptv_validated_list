@@ -41145,5 +41145,397 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "CFMTVChannel98.us",
+    "feed": "SD",
+    "title": "CFM TV Channel 98",
+    "url": "https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/cityftmyers/G2083_002/playlist.m3u8",
+    "quality": "360p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGEntertainment.it",
+    "feed": "SD",
+    "title": "CG Entertainment",
+    "url": "https://cgentertainment-cgtv-1-it.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGNTVChinese.tw",
+    "feed": "SD",
+    "title": "CGNTV Chinese",
+    "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGNTVJapan.jp",
+    "feed": "SD",
+    "title": "CGNTV Japan",
+    "url": "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": "http://japan.cgntv.net/HD_player_jp.html"
+  },
+  {
+    "channel": "CGTN.cn",
+    "feed": "SD",
+    "title": "CGTN",
+    "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTN.cn",
+    "feed": "SD",
+    "title": "CGTN",
+    "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTN.cn",
+    "feed": "SD",
+    "title": "CGTN",
+    "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTN.cn",
+    "feed": "SD",
+    "title": "CGTN",
+    "url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTN.cn",
+    "feed": "SD",
+    "title": "CGTN",
+    "url": "https://dash4.antik.sk/live/test_cgtn/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTN.cn",
+    "feed": "SD",
+    "title": "CGTN English",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNArabic.cn",
+    "feed": "SD",
+    "title": "CGTN Arabic",
+    "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNArabic.cn",
+    "feed": "SD",
+    "title": "CGTN Arabic",
+    "url": "https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNDocumentary.cn",
+    "feed": "SD",
+    "title": "CGTN Documentary",
+    "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNDocumentary.cn",
+    "feed": "SD",
+    "title": "CGTN Documentary",
+    "url": "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNDocumentary.cn",
+    "feed": "SD",
+    "title": "CGTN Documentary",
+    "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNDocumentary.cn",
+    "feed": "SD",
+    "title": "CGTN Documentary",
+    "url": "https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNDocumentary.cn",
+    "feed": "SD",
+    "title": "CGTN Documentary",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNFrench.cn",
+    "feed": "SD",
+    "title": "CGTN French",
+    "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNFrench.cn",
+    "feed": "SD",
+    "title": "CGTN Fran\u00e7ais",
+    "url": "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNFrench.cn",
+    "feed": "SD",
+    "title": "CGTN French",
+    "url": "https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNFrench.cn",
+    "feed": "SD",
+    "title": "CGTN French",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNGlobalBiz.cn",
+    "feed": "SD",
+    "title": "CGTN Global Biz",
+    "url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNRussian.cn",
+    "feed": "SD",
+    "title": "CGTN Russian",
+    "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNRussian.cn",
+    "feed": "SD",
+    "title": "CGTN Russian",
+    "url": "https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNSpanish.cn",
+    "feed": "SD",
+    "title": "CGTN Spanish",
+    "url": "http://45.186.106.147:8880/play/a06f/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNSpanish.cn",
+    "feed": "SD",
+    "title": "CGTN Spanish",
+    "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNSpanish.cn",
+    "feed": "SD",
+    "title": "CGTN Spanish",
+    "url": "https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNSpanish.cn",
+    "feed": "SD",
+    "title": "CGTN Spanish",
+    "url": "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CGTNSpanish.cn",
+    "feed": "SD",
+    "title": "CGTN Spanish",
+    "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ChacraTV.ar",
+    "feed": "SD",
+    "title": "Chacra TV",
+    "url": "https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ChadaTV.ma",
+    "feed": "SD",
+    "title": "Chada TV",
+    "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ChadaTV.ma",
+    "feed": "SD",
+    "title": "Chada TV",
+    "url": "https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ChadaTV.ma",
+    "feed": "SD",
+    "title": "Chada TV",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/chada/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ChamameTV.ar",
+    "feed": "SD",
+    "title": "Chamame TV",
+    "url": "https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ChangshaNewsChannel.cn",
+    "feed": "SD",
+    "title": "Changsha News Channel",
+    "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Channel4.ru",
+    "feed": "SD",
+    "title": "Channel 4",
+    "url": "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Channel4.uk",
+    "feed": "UK",
+    "title": "Channel 4",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Channel5.ru",
+    "feed": "SD",
+    "title": "\u041f\u044f\u0442\u044b\u0439 \u041a\u0430\u043d\u0430\u043b",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8",
+    "quality": "540p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": "WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer",
+    "referrer": null
+  },
+  {
+    "channel": "Channel5.sg",
+    "feed": "SD",
+    "title": "Channel 5",
+    "url": "https://cdn.qd.je/163189/ch5",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
