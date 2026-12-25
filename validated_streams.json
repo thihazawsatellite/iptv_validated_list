@@ -32341,5 +32341,457 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "beINMovies1Premiere.qa",
+    "feed": "SD",
+    "title": "beIN Movies 1 Premiere",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINMovies2Action.qa",
+    "feed": "SD",
+    "title": "beIN Movies 2 Action",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINMovies3Drama.qa",
+    "feed": "SD",
+    "title": "beIN Movies 3 Drama",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINMovies4Family.qa",
+    "feed": "SD",
+    "title": "beIN Movies 4 Family",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSeries1.qa",
+    "feed": "SD",
+    "title": "beIN Series 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSeries2.qa",
+    "feed": "SD",
+    "title": "beIN Series 2",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports1.qa",
+    "feed": "France",
+    "title": "beIN Sports 1 France",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports1.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports1Turk.tr",
+    "feed": "SD",
+    "title": "beIN Sports 1 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports2.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 2",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports2Turk.tr",
+    "feed": "SD",
+    "title": "beIN Sports 2 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports3.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 3",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports3Turk.tr",
+    "feed": "SD",
+    "title": "beIN Sports 3 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports4.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 4",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports4Turk.tr",
+    "feed": "SD",
+    "title": "beIN Sports 4 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports5.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 5",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports6.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 6",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports7.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 7",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports8.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports9.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 9",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports.qa",
+    "feed": "MENA",
+    "title": "beIN Sports",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsEnglish1.qa",
+    "feed": "SD",
+    "title": "beIN Sports English 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsNews.qa",
+    "feed": "SD",
+    "title": "beIN Sports News",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsUSA.us",
+    "feed": "SD",
+    "title": "beIN Sports USA",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsXtra1.qa",
+    "feed": "SD",
+    "title": "beIN Sports Xtra 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsXtra2.qa",
+    "feed": "SD",
+    "title": "beIN Sports Xtra 2",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsXtra3.qa",
+    "feed": "SD",
+    "title": "beIN Sports Xtra 3",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsXtra4.qa",
+    "feed": "SD",
+    "title": "beIN Sports Xtra 4",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsXtra5.qa",
+    "feed": "SD",
+    "title": "beIN Sports Xtra 5",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsXtra6.qa",
+    "feed": "SD",
+    "title": "beIN Sports Xtra 6",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsXtra7.qa",
+    "feed": "SD",
+    "title": "beIN Sports Xtra 7",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsXtra8.qa",
+    "feed": "SD",
+    "title": "beIN Sports Xtra 8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsXtra9.qa",
+    "feed": "SD",
+    "title": "beIN Sports Xtra 9",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSPORTSXTRA.us",
+    "feed": "SD",
+    "title": "beIN SPORTS XTRA",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSPORTSXTRA.us",
+    "feed": "SD",
+    "title": "BeIN Sports XTRA",
+    "url": "https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSPORTSXTRA.us",
+    "feed": "SD",
+    "title": "beIN SPORTS XTRA",
+    "url": "https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSPORTSXTRA.us",
+    "feed": "SD",
+    "title": "BeIN Sports XTRA",
+    "url": "https://bein-xtra-xumo.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSPORTSXTRAenEspanol.us",
+    "feed": "SD",
+    "title": "beIN Sports XTRA en Espanol",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSPORTSXTRAenEspanol.us",
+    "feed": "SD",
+    "title": "BeIN Sports XTRA en Espanol",
+    "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeitolAbbasTVChannel.iq",
+    "feed": "SD",
+    "title": "BeitolAbbas TV Channel",
+    "url": "https://live.beitolabbas.tv/live/beitolabbastv.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeJoykids.it",
+    "feed": "HD",
+    "title": "BeJoy.kids",
+    "url": "https://stream.paroledivita.org/bejoy.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Belarus1.by",
+    "feed": "HD",
+    "title": "Belarus-1 HD",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Belarus1.by",
+    "feed": "SD",
+    "title": "Belarus-1",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Belarus2.by",
+    "feed": "HD",
+    "title": "Belarus-2 HD",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Belarus3.by",
+    "feed": "HD",
+    "title": "Belarus-3 HD",
+    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
   }
 ]
