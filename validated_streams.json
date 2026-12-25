@@ -35983,5 +35983,403 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "Buzzr.us",
+    "feed": "SD",
+    "title": "BUZZR",
+    "url": "https://jmp2.uk/plu-5812bfbe4ced4f7b601b12e6.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Buzzr.us",
+    "feed": "SD",
+    "title": "Buzzr",
+    "url": "https://buzzr-vizio.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BVC.ar",
+    "feed": "SD",
+    "title": "BVC",
+    "url": "https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BVG.in",
+    "feed": "SD",
+    "title": "BVG",
+    "url": "https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BVN.nl",
+    "feed": "SD",
+    "title": "BVN",
+    "url": "http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L2/c0620faf/27ea2088.isml/.mpd",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BVN.nl",
+    "feed": "SD",
+    "title": "BVN",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8",
+    "quality": "540p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BX1.be",
+    "feed": "SD",
+    "title": "BX1",
+    "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8",
+    "quality": "504p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BX1.be",
+    "feed": "SD",
+    "title": "BX1",
+    "url": "https://59959724487e3.streamlock.net/stream/live/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BYUTV.us",
+    "feed": "SD",
+    "title": "BYU TV",
+    "url": "https://amg02604-byutv-amg02604c2-firetv-us-4981.playouts.now.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BYUTV.us",
+    "feed": "SD",
+    "title": "BYUtv",
+    "url": "https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BYUTV.us",
+    "feed": "SD",
+    "title": "BYUtv",
+    "url": "https://amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "C1.mn",
+    "feed": "SD",
+    "title": "C1",
+    "url": "https://cdn4.skygo.mn/live/disk1/C1/DASH-FTA/C1.mpd",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "C1.mn",
+    "feed": "SD",
+    "title": "C1",
+    "url": "https://cdn4.skygo.mn/live/disk1/C1/HLSv3-FTA/C1.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "C5N.ar",
+    "feed": "SD",
+    "title": "C5N",
+    "url": "http://200.50.155.180:8010/play/a0h22/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "C10.in",
+    "feed": "SD",
+    "title": "C-10",
+    "url": "https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "C31Melbourne.au",
+    "feed": "SD",
+    "title": "C31 Melbourne",
+    "url": "https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8",
+    "quality": "240p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CableImagenArmstrong.ar",
+    "feed": "SD",
+    "title": "Cable Imagen Armstrong",
+    "url": "https://stream.arcast.com.ar/casse/casse/playlist.m3u8",
+    "quality": "540p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Cablenoticias.co",
+    "feed": "SD",
+    "title": "Cablenoticias",
+    "url": "http://181.78.211.244:8005/play/a09u/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Cablenoticias.co",
+    "feed": "SD",
+    "title": "Cablenoticias",
+    "url": "http://186.33.57.100:8000/play/a27o/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CacciaePesca.it",
+    "feed": "SD",
+    "title": "Caccia e Pesca",
+    "url": "http://102.129.186.182:81/cacciapesca/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Cadena103TV.ar",
+    "feed": "SD",
+    "title": "Cadena103.TV",
+    "url": "https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CadenaA.bo",
+    "feed": "LaPaz",
+    "title": "Cadena A",
+    "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CadenaEliteGranada.es",
+    "feed": "SD",
+    "title": "Cadena Elite Granada",
+    "url": "https://cloudvideo.servers10.com:8081/8004/index.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CadenaTV.pe",
+    "feed": "HD",
+    "title": "Cadena TV",
+    "url": "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CadenaTV.pe",
+    "feed": "SD",
+    "title": "Cadena TV SD",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CADTV.py",
+    "feed": "SD",
+    "title": "CAD TV",
+    "url": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CafeFilm.ir",
+    "feed": "SD",
+    "title": "Cafe Film",
+    "url": "https://cafefhls.wns.live/hls/stream.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CafeTV24.it",
+    "feed": "SD",
+    "title": "CafeTV24",
+    "url": "https://srvx1.selftv.video/cafe/live/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CagneyLacey.de",
+    "feed": "GB",
+    "title": "Cagney & Lacey",
+    "url": "https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CalabriaTV.it",
+    "feed": "SD",
+    "title": "Calabria TV",
+    "url": "https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CalderaVision.cl",
+    "feed": "SD",
+    "title": "Caldera Vision",
+    "url": "https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CaliforniaMusicChannel.us",
+    "feed": "SD",
+    "title": "CMC California Music Channel",
+    "url": "https://cmc-ono.amagi.tv/hls/amagi_hls_data_cmcAAAAAA-cmc-ono/CDN/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CaliforniaMusicChannel.us",
+    "feed": "SD",
+    "title": "CMC California Music Channel",
+    "url": "https://cmc-ono.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CaliforniaMusicChannel.us",
+    "feed": "SD",
+    "title": "California Music Channel",
+    "url": "https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CaliforniaMusicChannel.us",
+    "feed": "SD",
+    "title": "California Music Channel",
+    "url": "https://cmc-kowdtv.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CaliTV.co",
+    "feed": "SD",
+    "title": "CaliTV",
+    "url": "https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Calle13Universal.es",
+    "feed": "SD",
+    "title": "Calle 13 Universal",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/calle_13_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CalvaryTV.in",
+    "feed": "SD",
+    "title": "Calvary TV",
+    "url": "https://cdn.pishow.tv/ott/live/963/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
