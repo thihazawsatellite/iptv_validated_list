@@ -61265,5 +61265,297 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "GodStandsTV.pk",
+    "feed": "Punjabi",
+    "title": "God Stands TV Punjabi",
+    "url": "https://online.godstands.tv:5443/WebRTCApp/streams/PunjabiStreaming.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GodStandsTV.pk",
+    "feed": "Tagalog",
+    "title": "God Stands TV Tagalog",
+    "url": "https://online.godstands.tv:5443/WebRTCApp/streams/Tagalog.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GODTV.uk",
+    "feed": "Asia",
+    "title": "GOD TV Asia",
+    "url": "https://cdn.pishow.tv/ott/live/1391/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GODTV.uk",
+    "feed": "Asia",
+    "title": "GOD TV Asia",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GODTV.uk",
+    "feed": "Asia",
+    "title": "GOD TV Asia",
+    "url": "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8",
+    "quality": "396p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GODTV.uk",
+    "feed": "USA",
+    "title": "GOD TV USA",
+    "url": "https://ott.god.tv/live/us/master.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoGoPlayTV.bo",
+    "feed": "SD",
+    "title": "GoGoPlayTV",
+    "url": "https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoGoPlayTV.bo",
+    "feed": "SD",
+    "title": "GoGoPlayTV",
+    "url": "http://190.181.61.93:8000/play/a00d/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoienaEus.es",
+    "feed": "SD",
+    "title": "Goiena Eus",
+    "url": "https://zuzenean.goienamedia.eus/goiena-telebista.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoierriIrratiTelebista.es",
+    "feed": "SD",
+    "title": "Goierri Irrati Telebista",
+    "url": "https://streaming.gitb.eus/hls/z.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GolazoNetwork.us",
+    "feed": "SD",
+    "title": "Golazo Network",
+    "url": "https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Golden.mx",
+    "feed": "Panregional",
+    "title": "Golden",
+    "url": "http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Golden.mx",
+    "feed": "Panregional",
+    "title": "Golden",
+    "url": "http://181.224.200.5:2277/play/a0do/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Golden.mx",
+    "feed": "Panregional",
+    "title": "Golden",
+    "url": "http://190.121.140.222:8081/GOLDEN/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Golden.mx",
+    "feed": "Panregional",
+    "title": "Golden",
+    "url": "http://138.121.15.230:9002/GOLDEN/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Golden.mx",
+    "feed": "Panregional",
+    "title": "Golden",
+    "url": "https://streaming.onnethn.com/GOLDEN_HD/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Golden.mx",
+    "feed": "Panregional",
+    "title": "Golden TV",
+    "url": "https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8",
+    "quality": "240p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoldenEdge.mx",
+    "feed": "Panregional",
+    "title": "Golden Edge",
+    "url": "http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoldenEdge.mx",
+    "feed": "Panregional",
+    "title": "Golden Edge",
+    "url": "http://181.224.200.5:2277/play/a0bd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoldenPlus.mx",
+    "feed": "SD",
+    "title": "Golden Plus",
+    "url": "http://45.5.118.152:8000/play/a03p/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Goldmines2.in",
+    "feed": "SD",
+    "title": "Goldmines 2",
+    "url": "https://samitaorigin.tangotv.in/GOLDMINES2/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Goldmines.in",
+    "feed": "SD",
+    "title": "Goldmines",
+    "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Goldmines.in",
+    "feed": "SD",
+    "title": "Goldmines",
+    "url": "https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Goldmines.in",
+    "feed": "SD",
+    "title": "Goldmines",
+    "url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoldminesAction.in",
+    "feed": "SD",
+    "title": "Goldmines Action",
+    "url": "https://fta.ektv.in/live/584/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "GoldminesAction.in",
+    "feed": "SD",
+    "title": "Goldmines Action",
+    "url": "https://samitaorigin.tangotv.in/GOLDMINESACTION/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoldminesBollywood.in",
+    "feed": "SD",
+    "title": "Goldmines Bollywood",
+    "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoldminesBollywood.in",
+    "feed": "SD",
+    "title": "Goldmines Bollywood",
+    "url": "https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "GoldminesMovies.in",
+    "feed": "SD",
+    "title": "Goldmines Movies",
+    "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
