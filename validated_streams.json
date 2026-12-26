@@ -39693,5 +39693,379 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "CartoonNetwork.us",
+    "feed": "East",
+    "title": "Cartoon Network",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetwork.us",
+    "feed": "East",
+    "title": "Cartoon Network East",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7",
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetwork.us",
+    "feed": "East",
+    "title": "Cartoon Network East",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
+    "quality": "432p",
+    "labels": [
+      "Not 24/7",
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkArabic.ae",
+    "feed": "SD",
+    "title": "Cartoon Network Arabic",
+    "url": "http://149.100.11.252:8000/play/a056/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkAsia.sg",
+    "feed": "HD",
+    "title": "Cartoon Network Asia",
+    "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkCEE.uk",
+    "feed": "Bulgary",
+    "title": "Cartoon Network CEE Bulgary",
+    "url": "http://213.91.179.28:8000/play/a08g",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkCEE.uk",
+    "feed": "CzechRepublic",
+    "title": "Cartoon Network CEE Czech Republic",
+    "url": "http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkCEE.uk",
+    "feed": "France",
+    "title": "Cartoon Network CEE France",
+    "url": "http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkCEE.uk",
+    "feed": "Hungary",
+    "title": "Cartoon Network CEE",
+    "url": "http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkCEE.uk",
+    "feed": "Poland",
+    "title": "Cartoon Network CEE Poland",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkCEE.uk",
+    "feed": "Ukraine",
+    "title": "Cartoon Network CEE Ukraine",
+    "url": "http://45.132.87.69:8080/cartoon_network/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkLatinAmerica.us",
+    "feed": "Brazil",
+    "title": "Cartoon Network Latin America Brazil",
+    "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkLatinAmerica.us",
+    "feed": "Brazil",
+    "title": "Cartoon Network Latin America Brazil",
+    "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkLatinAmerica.us",
+    "feed": "Brazil",
+    "title": "Cartoon Network Latin America Brazil",
+    "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkLatinAmerica.us",
+    "feed": "SouthAtlantic",
+    "title": "Cartoon Network Latin America South Atlantic",
+    "url": "http://158.172.217.18:8000/play/a03a/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkLatinAmerica.us",
+    "feed": "SouthPacific",
+    "title": "Cartoon Network Latin America South Pacific",
+    "url": "http://45.167.1.138:8000/play/a00w",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkMENA.uk",
+    "feed": "SD",
+    "title": "Cartoon Network MENA",
+    "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkMENA.uk",
+    "feed": "SD",
+    "title": "Cartoon Network MENA",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_cartoon_network_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CartoonNetworkWesternEurope.uk",
+    "feed": "Sweden",
+    "title": "Cartoon Network Western Europe Sweden",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CarubanTV.id",
+    "feed": "HD",
+    "title": "Caruban TV",
+    "url": "https://stream.carubantv.id/hls/0/stream.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": "https://stream.carubantv.id"
+  },
+  {
+    "channel": "CasaItalia53.it",
+    "feed": "SD",
+    "title": "Casa Italia 53",
+    "url": "https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CascaraTV.do",
+    "feed": "SD",
+    "title": "Cascara TV",
+    "url": "https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CasmaTV.pe",
+    "feed": "SD",
+    "title": "Casma TV",
+    "url": "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CasmaTV.pe",
+    "feed": "SD",
+    "title": "Casma TV",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CatamarcaTV.ar",
+    "feed": "SD",
+    "title": "Catamarca TV",
+    "url": "https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CatatumboTV.ve",
+    "feed": "SD",
+    "title": "Catatumbo TV",
+    "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8",
+    "quality": "406p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CatholicFaithNetwork.us",
+    "feed": "SD",
+    "title": "CFN Catholic Faith Network",
+    "url": "https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CatholicTV.us",
+    "feed": "SD",
+    "title": "Catholic TV",
+    "url": "https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CAtv.pr",
+    "feed": "SD",
+    "title": "Caribbean Advantage TV",
+    "url": "https://video2.getstreamhosting.com:19360/8216/8216.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Catve2.br",
+    "feed": "SD",
+    "title": "Catve2",
+    "url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CatveFM.br",
+    "feed": "SD",
+    "title": "Catve FM",
+    "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CatveMasterTV.br",
+    "feed": "SD",
+    "title": "Catve Master TV",
+    "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CaviTV.gn",
+    "feed": "SD",
+    "title": "Cavi TV",
+    "url": "https://broadlio.com/hls/tv/cavi-tv.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CayTV.tr",
+    "feed": "SD",
+    "title": "Cay TV",
+    "url": "https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CBC.eg",
+    "feed": "SD",
+    "title": "CBC",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CBCDrama.eg",
+    "feed": "SD",
+    "title": "CBC Drama",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
