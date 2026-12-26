@@ -32247,5 +32247,425 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "BeachTVMyrtleBeachTheGrandStrand.us",
+    "feed": "SD",
+    "title": "Beach TV Myrtle Beach & The Grand Strand",
+    "url": "http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeachTVMyrtleBeachTheGrandStrand.us",
+    "feed": "SD",
+    "title": "Beach TV Myrtle Beach & The Grand Strand",
+    "url": "https://5ed325193d4e1.streamlock.net:444/LiveTV/MTVHD/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeachTVPanamaCity.us",
+    "feed": "SD",
+    "title": "Beach TV Panama City",
+    "url": "http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeachTVPanamaCity.us",
+    "feed": "SD",
+    "title": "Beach TV Panama City",
+    "url": "https://5ed325193d4e1.streamlock.net:444/LiveTV/BTVHD/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeatsRadio.ar",
+    "feed": "SD",
+    "title": "Beats Radio",
+    "url": "https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8",
+    "quality": "480p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BEATTV.nl",
+    "feed": "SD",
+    "title": "BE@TTV",
+    "url": "https://tv.beatfm.nl/live.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeautifulLifeTV.tw",
+    "feed": "SD",
+    "title": "Beautiful Life TV",
+    "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeautyON.ro",
+    "feed": "SD",
+    "title": "Beauty ON",
+    "url": "http://91.235.165.117:8002/play/bautyon_hd/index.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Beautyz.il",
+    "feed": "SD",
+    "title": "Beautyz",
+    "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeavisandButtHead.se",
+    "feed": "DK",
+    "title": "Beavis and Butt-Head",
+    "url": "https://jmp2.uk/plu-6486e8984cfc2c0008b6844e.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeavisandButtHead.se",
+    "feed": "NO",
+    "title": "Beavis and Butt-Head",
+    "url": "https://jmp2.uk/plu-6486e8328e3c0a0008e5686c.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BeavisandButtHead.se",
+    "feed": "SE",
+    "title": "Beavis and Butt-Head",
+    "url": "https://jmp2.uk/plu-6486e8b48e3c0a0008e56914.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Becker.de",
+    "feed": "DACH",
+    "title": "Becker",
+    "url": "https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Becker.se",
+    "feed": "DK",
+    "title": "Becker",
+    "url": "https://jmp2.uk/plu-672e157d7d5da5000812872d.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Becker.se",
+    "feed": "NO",
+    "title": "Becker",
+    "url": "https://jmp2.uk/plu-672e1634e482950008c759a5.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Becker.se",
+    "feed": "SE",
+    "title": "Becker",
+    "url": "https://jmp2.uk/plu-672e16f5daad7f0008929a0d.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beIN4K.qa",
+    "feed": "UHD",
+    "title": "beIN 4K",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8",
+    "quality": "2160p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINDrama1.qa",
+    "feed": "SD",
+    "title": "beIN Drama 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINGourmet.qa",
+    "feed": "SD",
+    "title": "beIN Gourmet",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINMovies1Premiere.qa",
+    "feed": "SD",
+    "title": "beIN Movies 1 Premiere",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINMovies2Action.qa",
+    "feed": "SD",
+    "title": "beIN Movies 2 Action",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINMovies3Drama.qa",
+    "feed": "SD",
+    "title": "beIN Movies 3 Drama",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINMovies4Family.qa",
+    "feed": "SD",
+    "title": "beIN Movies 4 Family",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSeries1.qa",
+    "feed": "SD",
+    "title": "beIN Series 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSeries2.qa",
+    "feed": "SD",
+    "title": "beIN Series 2",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports1.qa",
+    "feed": "France",
+    "title": "beIN Sports 1 France",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports1.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports1Turk.tr",
+    "feed": "SD",
+    "title": "beIN Sports 1 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports2.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 2",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports2Turk.tr",
+    "feed": "SD",
+    "title": "beIN Sports 2 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports3.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 3",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports3Turk.tr",
+    "feed": "SD",
+    "title": "beIN Sports 3 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports4.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 4",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports4Turk.tr",
+    "feed": "SD",
+    "title": "beIN Sports 4 Turk",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports5.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 5",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports6.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 6",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports7.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 7",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports8.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 8",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports9.qa",
+    "feed": "MENA",
+    "title": "beIN Sports 9",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSports.qa",
+    "feed": "MENA",
+    "title": "beIN Sports",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsEnglish1.qa",
+    "feed": "SD",
+    "title": "beIN Sports English 1",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "beINSportsNews.qa",
+    "feed": "SD",
+    "title": "beIN Sports News",
+    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
