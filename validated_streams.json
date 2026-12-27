@@ -15910,5 +15910,255 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Travel Escapes",
+    "url": "https://videoelephantlimited-travelescapes-1-us.ohlscdn.wurl.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Unleashed by DOGTV",
+    "url": "https://amg26269-dogtv-amg26269c2-stirr-us-8504.playouts.now.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Valuetainment",
+    "url": "https://videoelephant-limited-valuetainment-1-us.ohlscdn.wurl.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "The Breakfast Club on iHeartRadio",
+    "url": "https://aegis-cloudfront-1.tubi.video/94121431-038e-4a12-9634-3978765cde03/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Daily Animated",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/daily_animated_1/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Daily Live Action",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/daily_liveaction_1/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Mr. Pickles",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/mr-pickles/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Squidbillies",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/squidbillies/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Superjail",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/superjail/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Test 1",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/test-1/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Test 2",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/test-2/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Test 3",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/test-3/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Test 4",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/test-4/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Test 5",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/test-5/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Tim and Eric",
+    "url": "https://adultswim-vodlive.cdn.turner.com/tim-and-eric/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim Toonami",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/toonami/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Adult Swim William's Stream",
+    "url": "https://adultswim-vodlive.cdn.turner.com/live/williams-stream/stream.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "ABC 13 Las Vegas NV (KTNV)",
+    "url": "https://content.uplynk.com/channel/39919d3f7a074eefa8bf579214e952f9.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "A&E: Chaos on Cam",
+    "url": "https://amg00276-amg00276c19-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00276-amg00276c19-amgplt0022/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "A&E: Live PD Presents",
+    "url": "https://amg00276-amg00276c26-vizio-us-8687.playouts.now.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Alien Nation",
+    "url": "https://linear-888.frequency.stream/mt/vizio/888/hls/master/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "America Says",
+    "url": "https://d2uij1im12h4nm.cloudfront.net/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
