@@ -112219,5 +112219,1177 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "StarMaaMovies.in",
+    "feed": "HD",
+    "title": "Star Maa Movies HD",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarPlus.uk",
+    "feed": "SD",
+    "title": "StarPlus",
+    "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarPravah.in",
+    "feed": "HD",
+    "title": "Star Pravah HD",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarSportsKhel.in",
+    "feed": "SD",
+    "title": "Star Sports Khel",
+    "url": "http://103.175.73.12:8080/live/151/151_0.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrek.us",
+    "feed": "BR",
+    "title": "Pluto TV Star Trek",
+    "url": "https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrek.us",
+    "feed": "LatAm",
+    "title": "Pluto TV Star Trek",
+    "url": "https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrek.us",
+    "feed": "US",
+    "title": "Star Trek",
+    "url": "https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrekDeepSpaceNine.us",
+    "feed": "SD",
+    "title": "Star Trek: Deep Space Nine",
+    "url": "https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrekMovies.se",
+    "feed": "DK",
+    "title": "Star Trek Movies",
+    "url": "https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrekMovies.se",
+    "feed": "NO",
+    "title": "Star Trek Movies",
+    "url": "https://jmp2.uk/plu-6400c228498393000878a9b7.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrekMovies.se",
+    "feed": "SE",
+    "title": "Star Trek Movies",
+    "url": "https://jmp2.uk/plu-6400c2a6cb41a40008dbe5bc.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrekTheNextGeneration.us",
+    "feed": "SD",
+    "title": "Star Trek: The Next Generation",
+    "url": "https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrekTheOriginalSeries.se",
+    "feed": "DK",
+    "title": "Star Trek: The Original Series",
+    "url": "https://jmp2.uk/plu-693add137e308621c051e733.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrekTheOriginalSeries.se",
+    "feed": "NO",
+    "title": "Star Trek: The Original Series",
+    "url": "https://jmp2.uk/plu-693addd62bf6cf7414c4b2fc.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrekTheOriginalSeries.se",
+    "feed": "SE",
+    "title": "Star Trek: The Original Series",
+    "url": "https://jmp2.uk/plu-693ade4d569386f93f235bb6.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTrekVoyager.us",
+    "feed": "SD",
+    "title": "Star Trek: Voyager",
+    "url": "https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarTV.mn",
+    "feed": "SD",
+    "title": "Star TV",
+    "url": "https://cdn4.skygo.mn/live/disk1/Star/DASH-FTA/Star.mpd",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "StarTV.mn",
+    "feed": "SD",
+    "title": "Star TV",
+    "url": "https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "StarTV.tr",
+    "feed": "SD",
+    "title": "Star TV",
+    "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarVijay.in",
+    "feed": "UK",
+    "title": "Star Vijay",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8",
+    "quality": "396p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarWorldMiddleEast.ae",
+    "feed": "SD",
+    "title": "Star World Middle East",
+    "url": "http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Starz.us",
+    "feed": "East",
+    "title": "Starz",
+    "url": "http://23.237.104.27:8080/USA_STARZ/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Starz.us",
+    "feed": "West",
+    "title": "Starz West",
+    "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarzComedy.us",
+    "feed": "East",
+    "title": "Starz Comedy",
+    "url": "http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StarzKidsFamily.us",
+    "feed": "East",
+    "title": "Starz Kids & Family",
+    "url": "http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SteelbirdMusic.in",
+    "feed": "SD",
+    "title": "Steelbird Music",
+    "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SteiermarkTV.at",
+    "feed": "SD",
+    "title": "Steiermark TV",
+    "url": "https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd4/playlist.m3u8?ref=",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Stereo5TV.it",
+    "feed": "SD",
+    "title": "Stereo 5 TV",
+    "url": "https://stream1.aswifi.it/stereo5/live/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SterkTV.be",
+    "feed": "SD",
+    "title": "Sterk TV",
+    "url": "https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SterkTV.be",
+    "feed": "SD",
+    "title": "Sterk TV Kurdish",
+    "url": "https://zindi.sterk.tv/live/sterk.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayAlternative.ca",
+    "feed": "SD",
+    "title": "Stingray Alternative",
+    "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayCityscapes.ca",
+    "feed": "HD",
+    "title": "Stingray Cityscapes",
+    "url": "https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayClassica.ca",
+    "feed": "SD",
+    "title": "Stingray Classica",
+    "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayClassicRock.ca",
+    "feed": "SD",
+    "title": "Stingray Classic Rock",
+    "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayCozyCafe.ca",
+    "feed": "HD",
+    "title": "Stingray Cozy Cafe",
+    "url": "https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayDJAZZ.ca",
+    "feed": "SD",
+    "title": "Stingray DJAZZ",
+    "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayDJAZZ.ca",
+    "feed": "SD",
+    "title": "Stingray DJAZZ",
+    "url": "https://jmp2.uk/plu-696689d13b9ce349c9be3a18.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayEasyListening.ca",
+    "feed": "SD",
+    "title": "Stingray Easy Listening",
+    "url": "https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayEverything80s.ca",
+    "feed": "SD",
+    "title": "Stingray Remember the 80s",
+    "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayFlashback70s.ca",
+    "feed": "SD",
+    "title": "Stingray Flashback 70s",
+    "url": "https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayHitList.ca",
+    "feed": "SD",
+    "title": "Stingray Hit List",
+    "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayHolidayHits.ca",
+    "feed": "SD",
+    "title": "Stingray Holiday Hits",
+    "url": "https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayHolidayscapes.ca",
+    "feed": "HD",
+    "title": "Stingray Holidayscapes",
+    "url": "https://d10cyxntpn0bwm.cloudfront.net/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayHolidayscapes.ca",
+    "feed": "HD",
+    "title": "Stingray Holidayscapes",
+    "url": "https://lotus.stingray.com/manifest/holidayscapes-hol001ads_hol001-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayHolidayscapes.ca",
+    "feed": "HD",
+    "title": "Stingray Holidayscapes",
+    "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayHotCountry.ca",
+    "feed": "SD",
+    "title": "Stingray Hot Country",
+    "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayiConcerts.ca",
+    "feed": "HD",
+    "title": "Stingray iConcerts HD",
+    "url": "https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayJukeboxOldies.ca",
+    "feed": "SD",
+    "title": "Stingray Jukebox Oldies",
+    "url": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayKaraoke.ca",
+    "feed": "SD",
+    "title": "Stingray Karaoke",
+    "url": "https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayNaturescape.ca",
+    "feed": "SD",
+    "title": "Stingray Naturescape",
+    "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayNaturescape.ca",
+    "feed": "SD",
+    "title": "Naturescape",
+    "url": "https://jmp2.uk/plu-5812bd9f249444e05d09cc4e.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayNothinBut90s.ca",
+    "feed": "SD",
+    "title": "Stingray Nothin' But 90s",
+    "url": "https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayPopAdult.ca",
+    "feed": "SD",
+    "title": "Stingray Pop Adult",
+    "url": "https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayRomanceLatino.ca",
+    "feed": "SD",
+    "title": "Stingray Romance Latino",
+    "url": "https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingraySmoothJazz.ca",
+    "feed": "SD",
+    "title": "Stingray Smooth Jazz",
+    "url": "https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingraySoulStorm.ca",
+    "feed": "SD",
+    "title": "Stingray Soul Storm",
+    "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayStargaze.ca",
+    "feed": "HD",
+    "title": "Stingray Stargaze",
+    "url": "https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayTheSpa.ca",
+    "feed": "SD",
+    "title": "Stingray The Spa",
+    "url": "https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayTodaysKPop.ca",
+    "feed": "SD",
+    "title": "Stingray Today's KPOP",
+    "url": "https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StingrayTodaysLatinPop.ca",
+    "feed": "SD",
+    "title": "Stingray Today's Latin Pop",
+    "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StorieCriminali.es",
+    "feed": "IT",
+    "title": "Storie Criminali",
+    "url": "https://jmp2.uk/plu-66177d18c8311c0008d077d0.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StoriesbyAMC.us",
+    "feed": "SD",
+    "title": "Stories by AMC",
+    "url": "https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Story4.hu",
+    "feed": "Czechia",
+    "title": "Story4 Czechia",
+    "url": "http://88.212.7.14/live/story_4_cze_atk/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "Story4.hu",
+    "feed": "SD",
+    "title": "Story4",
+    "url": "http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "StoryChannelTV.ma",
+    "feed": "SD",
+    "title": "StoryChannel TV",
+    "url": "https://136044159.r.cdnsun.net/storychannel.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StoryTelevision.us",
+    "feed": "KPVMLD",
+    "title": "Story Television KPVM-LD",
+    "url": "https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8",
+    "quality": "480p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StoryTelevision.us",
+    "feed": "WCIUTV",
+    "title": "Story Television",
+    "url": "https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "STOUChannel.th",
+    "feed": "SD",
+    "title": "STOU Channel",
+    "url": "https://stream1.stou.ac.th/live/stou_720p/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StranaFM.ru",
+    "feed": "SD",
+    "title": "\u0421\u0442\u0440\u0430\u043d\u0430 FM",
+    "url": "http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StranaFM.ru",
+    "feed": "SD",
+    "title": "\u0421\u0442\u0440\u0430\u043d\u0430 \u0424\u041c",
+    "url": "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StreamForce360.co",
+    "feed": "Main",
+    "title": "StreamForce 360",
+    "url": "https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StreekstadCentral.nl",
+    "feed": "SD",
+    "title": "Streekstad Alkmaar Centraal",
+    "url": "https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StreekTV.nl",
+    "feed": "SD",
+    "title": "Streek TV",
+    "url": "http://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Strongman.us",
+    "feed": "Germany",
+    "title": "Strongman Champions League",
+    "url": "https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Strongman.us",
+    "feed": "UK",
+    "title": "Strongman",
+    "url": "https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Strongman.us",
+    "feed": "UK",
+    "title": "Strongman Champions League",
+    "url": "https://rightsboosterltd-scl-1-gb.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StrongmanChampionsLeague.uk",
+    "feed": "SD",
+    "title": "Strongman Champions League",
+    "url": "https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StrongmanChampionsLeague.uk",
+    "feed": "SD",
+    "title": "Strongman Champions League",
+    "url": "https://rightsboosterltd-scl-1-dk.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StrongmanChampionsLeague.uk",
+    "feed": "SD",
+    "title": "Strongman Champions League",
+    "url": "https://rightsboosterltd-scl-1-fi.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StrongmanChampionsLeague.uk",
+    "feed": "SD",
+    "title": "Strongman Champions League",
+    "url": "https://rightsboosterltd-scl-1-nl.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StrongmanChampionsLeague.uk",
+    "feed": "SD",
+    "title": "Strongman Champions League",
+    "url": "https://rightsboosterltd-scl-1-no.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StrongmanChampionsLeague.uk",
+    "feed": "SD",
+    "title": "Strongman Champions League",
+    "url": "https://rightsboosterltd-scl-1-se.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StrongmanChampionsLeague.uk",
+    "feed": "SD",
+    "title": "Strongman Champions League",
+    "url": "https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "STS.ru",
+    "feed": "SD",
+    "title": "STS",
+    "url": "http://tshift-1.telecoma.tv/sts/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "STS.ru",
+    "feed": "SD",
+    "title": "\u0421\u0422\u0421",
+    "url": "https://streaming.televizor-24-tochka.ru/live/296.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "STS.ru",
+    "feed": "SD",
+    "title": "\u0421\u0422\u0421",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8",
+    "quality": "540p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": "WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer",
+    "referrer": null
+  },
+  {
+    "channel": "STSLove.ru",
+    "feed": "SD",
+    "title": "STS Love",
+    "url": "https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "STSLove.ru",
+    "feed": "SD",
+    "title": "\u0421\u0422\u0421 Love",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8",
+    "quality": "540p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": "WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer",
+    "referrer": null
+  },
+  {
+    "channel": "StuBru.be",
+    "feed": "SD",
+    "title": "StuBru",
+    "url": "https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StuBru.be",
+    "feed": "SD",
+    "title": "StuBru",
+    "url": "https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.mpd",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Studio040TV.nl",
+    "feed": "SD",
+    "title": "Studio040 TV",
+    "url": "https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioOnePlus.in",
+    "feed": "SD",
+    "title": "Studio One +",
+    "url": "https://d2gvyg6lvauoko.cloudfront.net/230226/studiooneplus/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioOnePlus.in",
+    "feed": "SD",
+    "title": "Studio One +",
+    "url": "https://fta.ektv.in/live/213/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "StudioOnePlus.in",
+    "feed": "SD",
+    "title": "Studio One +",
+    "url": "https://mumt04.tangotv.in/m18aqlK4STUDIOONEPLUS/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioOnePlus.in",
+    "feed": "SD",
+    "title": "Studio One +",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/StudioOnePlus.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioOnePlus.in",
+    "feed": "SD",
+    "title": "Studio One +",
+    "url": "https://cdn.pishow.tv/ott/live/276/master.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioPascoTV.pe",
+    "feed": "SD",
+    "title": "Studio Pasco TV",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioRheden.nl",
+    "feed": "SD",
+    "title": "Studio Rheden",
+    "url": "https://stream.studiorhedenlive.nl/hlstv/stream.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioUniversalLatinAmerica.us",
+    "feed": "Brazil",
+    "title": "Studio Universal Latin America Brazil",
+    "url": "http://187.102.210.46/universo/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioUniversalLatinAmerica.us",
+    "feed": "Colombia",
+    "title": "Studio Universal Latin America Colombia",
+    "url": "http://45.171.64.30:2000/play/a04o/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioUniversalLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "Studio Universal Latin America",
+    "url": "http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioUniversalLatinAmerica.us",
+    "feed": "Panregional",
+    "title": "Studio Universal Latin America",
+    "url": "http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioUniversalLatinAmerica.us",
+    "feed": "South",
+    "title": "Studio Universal Latin America South",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioYuva.in",
+    "feed": "SD",
+    "title": "Studio Yuva",
+    "url": "https://d2gvyg6lvauoko.cloudfront.net/230226/studioyuva/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StudioYuva.in",
+    "feed": "SD",
+    "title": "Studio Yuva",
+    "url": "https://mumt01.tangotv.in/O5aw8Zn3STUDIOYUVA/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "StugfixarnaNorge.se",
+    "feed": "SE",
+    "title": "Stugfixarna Norge",
+    "url": "https://jmp2.uk/plu-61c18ec6ac860c0007684981.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "STV.by",
+    "feed": "HD",
+    "title": "STV HD",
+    "url": "https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "STV.by",
+    "feed": "SD",
+    "title": "STV",
+    "url": "http://86.57.147.236/HLS/ctvby/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "STV.hr",
+    "feed": "SD",
+    "title": "STV",
+    "url": "http://89.201.163.244:8080/hls/hdmi.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "STVETelebasica.hn",
+    "feed": "SD",
+    "title": "STVE Telebasica",
+    "url": "https://streamingcws30.com/suyapa/videosuyapa/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "STVHaryanaNews.in",
+    "feed": "SD",
+    "title": "STV Haryana News",
+    "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "STZTV.br",
+    "feed": "SD",
+    "title": "STZ TV",
+    "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SuaraSurabayaVisualRadio.id",
+    "feed": "Surabaya",
+    "title": "Suara Surabaya Visual Radio",
+    "url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": "https://www.suarasurabaya.net/"
+  },
+  {
+    "channel": "Subbota.ru",
+    "feed": "SD",
+    "title": "Subbota!",
+    "url": "https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Subbota.ru",
+    "feed": "SD",
+    "title": "Subbota!",
+    "url": "http://217.114.191.150/Subbota/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Subbota.ru",
+    "feed": "SD",
+    "title": "\u0421\u0443\u0431\u0431\u043e\u0442\u0430!",
+    "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8",
+    "quality": "450p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": "WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer",
+    "referrer": null
   }
 ]
