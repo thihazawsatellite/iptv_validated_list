@@ -66641,5 +66641,75 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "JewishLifeTelevision.us",
+    "feed": "SD",
+    "title": "Jewish Life Television",
+    "url": "https://a-cdn.klowdtv.com/live3/jltv_720p/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "JewishLifeTelevision.us",
+    "feed": "SD",
+    "title": "Jewish Life Television",
+    "url": "https://jlt-jltv-stirr.otteravision.com/jlt/jltv/jltv.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "JewishLifeTelevision.us",
+    "feed": "SD",
+    "title": "Jewish Life Television",
+    "url": "https://jlt-jltv-xumo.otteravision.com/jlt/jltv/jltv.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "JiangsuPublicNewsChannel.cn",
+    "feed": "SD",
+    "title": "Jiangsu Public & News Channel",
+    "url": "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "JibekJoly.kz",
+    "feed": "HD",
+    "title": "Jibek Joly HD",
+    "url": "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Jihoceskatelevize.cz",
+    "feed": "SD",
+    "title": "Jiho\u010desk\u00e1 televize",
+    "url": "https://vysilani.zaktv.cz/broadcast/hls/jtv/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Jim.fi",
+    "feed": "SD",
+    "title": "Jim",
+    "url": "https://live-fi.tvkaista.net/jim/live.m3u8?hd=true",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
