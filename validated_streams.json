@@ -8280,5 +8280,717 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV True Crime",
+    "url": "https://jmp2.uk/plu-61c0b438244e50000758083b.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Project Runway",
+    "url": "https://jmp2.uk/plu-62724c8465731f0007b6cd86.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Rawhide",
+    "url": "https://jmp2.uk/plu-6964bb3640c8de392514a0c6.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Realmadrid TV",
+    "url": "https://jmp2.uk/plu-660d7232635c75000828c95a.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Renegade",
+    "url": "https://jmp2.uk/plu-699c1998d5b4d030870ff998.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Retake E-sport Live",
+    "url": "https://jmp2.uk/plu-69a164f76c0414a7ec68de54.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "River Monsters",
+    "url": "https://jmp2.uk/plu-662a26cb5a402e00086b2801.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Sk\u00e5l",
+    "url": "https://jmp2.uk/plu-64188b8483f58900083bc954.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Smithsonian Channel Selects",
+    "url": "https://jmp2.uk/plu-61fb9907b1b78d000717ed9f.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "The New Detectives",
+    "url": "https://jmp2.uk/plu-61814dd68a368d0007d78c53.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Totally Turtles",
+    "url": "https://jmp2.uk/plu-61c185e36faf920007f04b6e.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "UFC",
+    "url": "https://jmp2.uk/plu-6792066f3de7c8cf941e7ce3.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "World of Love Island",
+    "url": "https://jmp2.uk/plu-6440f73ee94c380008ccddc8.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Mechplus",
+    "url": "https://mechtvltd-mechplus-1-se.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "NatureTime",
+    "url": "https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "The Wicked Tuna Channel",
+    "url": "https://amg00353-lionsgatestudio-wickedtunase-samsungse-w4kcr.amagi.tv/playlist/amg00353-lionsgatestudio-wickedtunase-samsungse/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Waterbear",
+    "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-samsungse/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "V2BEAT",
+    "url": "https://abr.de1se01.v2beat.live/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "5 Emergency Rescue",
+    "url": "https://jmp2.uk/plu-63c1384e829c850007922ca4.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "5 Exploring Britain",
+    "url": "https://jmp2.uk/plu-5ddf901280e3550009139c86.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "5 Trucking Hell",
+    "url": "https://jmp2.uk/plu-656df2849d5ac400083be647.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "60 Days in Jail",
+    "url": "https://jmp2.uk/plu-68c8203efef6d8a2a6f13906.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "A Haunting",
+    "url": "https://jmp2.uk/plu-64ff1d92d545e9000877fba4.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Arthur",
+    "url": "https://jmp2.uk/plu-62556bfa3261a300076b0baa.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "AWSN",
+    "url": "https://jmp2.uk/plu-66fd37885049580008d295b6.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "BET Pluto TV",
+    "url": "https://jmp2.uk/plu-604f8f8622166000071a929f.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Bloodline Detectives",
+    "url": "https://jmp2.uk/plu-63d91cc58795f30008678e9d.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Bondi Rescue",
+    "url": "https://jmp2.uk/plu-660be37e7bcd860008793a6a.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Born to Kill",
+    "url": "https://jmp2.uk/plu-650315163a0d700008bb07f8.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Catfish",
+    "url": "https://jmp2.uk/plu-625eaebc2a73a00007d3f855.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Evidence of Evil",
+    "url": "https://jmp2.uk/plu-64c37e47dac71b000809abab.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Flashpoint",
+    "url": "https://jmp2.uk/plu-66a10eacfe11e500084c6925.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Funny AF",
+    "url": "https://jmp2.uk/plu-65a6a5e90c7ff50008cb9815.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Hawaii Five-O",
+    "url": "https://jmp2.uk/plu-68503d3bc692373f0158c43f.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Hercules: The Legendary Journeys",
+    "url": "https://jmp2.uk/plu-68e38aaf8082ad3760def7bc.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "History Hunters",
+    "url": "https://jmp2.uk/plu-65819fc1b9adc4000813f37d.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Hoarders",
+    "url": "https://jmp2.uk/plu-698a040b48d98175cb870fc5.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "I Survived...",
+    "url": "https://jmp2.uk/plu-68c82005be767928b4a8ef0c.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Ice Road Truckers",
+    "url": "https://jmp2.uk/plu-68c8201b1e5aaf77c47d9605.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Icons Unearthed+",
+    "url": "https://jmp2.uk/plu-686fc8fe1889b4ad04604704.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Most Haunted: Unseen",
+    "url": "https://jmp2.uk/plu-68e3bffe1cfcd7541d59090f.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Murdertown",
+    "url": "https://jmp2.uk/plu-69038c2ee0e0c5f8208c033a.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "NOW 70's",
+    "url": "https://jmp2.uk/plu-64c37e710e086a0009e824ab.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Now 80's",
+    "url": "https://jmp2.uk/plu-6490254fd2c47c00083a5743.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV 80's Action",
+    "url": "https://jmp2.uk/plu-66d717d2abec540008ba7ec4.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Action",
+    "url": "https://jmp2.uk/plu-5dbfeb961b411c00090b52b3.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Comedy Movies",
+    "url": "https://jmp2.uk/plu-5c363c2411c5ca053f198f97.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Crime Drama",
+    "url": "https://jmp2.uk/plu-65a6a7a00c7ff50008cba07b.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Drama",
+    "url": "https://jmp2.uk/plu-5ddf91149880d60009d35d27.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV History",
+    "url": "https://jmp2.uk/plu-5d4af1803e7983b391d73b13.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Horror",
+    "url": "https://jmp2.uk/plu-612cda102f5f18000705e0bf.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Kids",
+    "url": "https://jmp2.uk/plu-5ad8d54be738977e2c310940.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Paranormal",
+    "url": "https://jmp2.uk/plu-5d4af2ffa9506ab29cf38c38.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Reality",
+    "url": "https://jmp2.uk/plu-5bd8186d53ed2c6334ea0855.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Sci-Fi",
+    "url": "https://jmp2.uk/plu-5dc02a44a9518600094273ac.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Science",
+    "url": "https://jmp2.uk/plu-5d9492c77ea6f99188738ff1.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Snooker 900",
+    "url": "https://jmp2.uk/plu-655b7cbb2c46f300086f0afa.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Thrillers",
+    "url": "https://jmp2.uk/plu-5dbfedccc563080009b60f4a.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pluto TV Westerns",
+    "url": "https://jmp2.uk/plu-5d4bdb635ce813b38639e6a3.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Pok\u00e9mon",
+    "url": "https://jmp2.uk/plu-6683cd71a1d7ad000866ec6a.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Relic Hunter",
+    "url": "https://jmp2.uk/plu-68e3b6112baff9f069d02540.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "River Monsters",
+    "url": "https://jmp2.uk/plu-682453731295f98347e92da8.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Rookie Blue",
+    "url": "https://jmp2.uk/plu-63fe2ec4dff38e000835f786.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Sister Sister",
+    "url": "https://jmp2.uk/plu-6695294632e25300084bb61b.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Six Million Dollar Man",
+    "url": "https://jmp2.uk/plu-68e38b005c876cf730fcbf0f.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "South Park",
+    "url": "https://jmp2.uk/plu-64edf6eaa7ec0d000812f58c.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Totally Turtles",
+    "url": "https://jmp2.uk/plu-656ef4af4261ca00083c8f37.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Whose Line Is It Anyway?",
+    "url": "https://jmp2.uk/plu-672cb91149c40600081cbee5.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Wicked Tuna",
+    "url": "https://jmp2.uk/plu-63693fa2bfa0690007ebc880.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "World War TV",
+    "url": "https://jmp2.uk/plu-6319ee0cf78bb10007ee5e6b.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": null,
+    "feed": null,
+    "title": "Wrestling Legends TV",
+    "url": "https://jmp2.uk/plu-68c820525ec82769fdfcd104.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
