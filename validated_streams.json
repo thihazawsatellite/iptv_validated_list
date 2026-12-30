@@ -98399,5 +98399,215 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "SoReal.us",
+    "feed": "UK",
+    "title": "So\u2026 Real",
+    "url": "https://all3media-soreal-1-gb.samsung.wurl.tv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Sorozatklub.hu",
+    "feed": "SD",
+    "title": "Sorozatklub",
+    "url": "http://88.212.7.14/live/sorozatklub_atk/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "SorozatPlus.hu",
+    "feed": "SD",
+    "title": "Sorozat+",
+    "url": "http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "SorTV.md",
+    "feed": "SD",
+    "title": "Sor TV",
+    "url": "http://188.237.212.16:8888/live/cameraFeed.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SOSKanalPlus.rs",
+    "feed": "SD",
+    "title": "SOS Kanal Plus",
+    "url": "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SoundViewCommunityMedia.us",
+    "feed": "SD",
+    "title": "Sound View Community Media Education",
+    "url": "https://livestream.telvue.com/soundviewcmt2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "quality": "480p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SoundViewCommunityMedia.us",
+    "feed": "SD",
+    "title": "Sound View Community Media Public",
+    "url": "https://livestream.telvue.com/soundviewcmt1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "quality": "480p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SouthPark.us",
+    "feed": "CA",
+    "title": "South Park",
+    "url": "https://jmp2.uk/plu-62bdb1c5e25122000798ac79.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SouthParkArmageddon.se",
+    "feed": "DK",
+    "title": "South Park Armageddon",
+    "url": "https://jmp2.uk/plu-660bff28516d260008479e23.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SouthParkArmageddon.se",
+    "feed": "NO",
+    "title": "South Park Armageddon",
+    "url": "https://jmp2.uk/plu-660bff5724e1d000085b7c07.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SouthParkArmageddon.se",
+    "feed": "SE",
+    "title": "South Park Armageddon",
+    "url": "https://jmp2.uk/plu-660bff7dc8311c0008b4bdb4.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SouthParkButtersCollection.de",
+    "feed": "DACH",
+    "title": "South Park: Butters Collection",
+    "url": "https://jmp2.uk/plu-646b14a0e94c3800082a8d3a.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SouthVision.in",
+    "feed": "SD",
+    "title": "South Vision",
+    "url": "https://live.skystream.in/live/southvsnklm/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SOUTV.br",
+    "feed": "SD",
+    "title": "SOU TV",
+    "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SowetoTV.za",
+    "feed": "SD",
+    "title": "Soweto TV",
+    "url": "https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SoyonGegeeruulegchTV.mn",
+    "feed": "SD",
+    "title": "\u0421\u043e\u0451\u043d \u0413\u044d\u0433\u044d\u044d\u0440\u04af\u04af\u043b\u044d\u0433\u0447",
+    "url": "https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/DASH-FTA/SoyonGegeeruulegch.mpd",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "SoyonGegeeruulegchTV.mn",
+    "feed": "SD",
+    "title": "\u0421\u043e\u0451\u043d \u0413\u044d\u0433\u044d\u044d\u0440\u04af\u04af\u043b\u044d\u0433\u0447",
+    "url": "https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/HLSv3-FTA/SoyonGegeeruulegch.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "SOYPlanchaTV.cr",
+    "feed": "SD",
+    "title": "SOY Plancha TV",
+    "url": "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Soyuz.ru",
+    "feed": "SD",
+    "title": "\u0421\u043e\u044e\u0437",
+    "url": "https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "Soyuzny.ru",
+    "feed": "SD",
+    "title": "Soyuzny",
+    "url": "https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "SozcuTV.tr",
+    "feed": "SD",
+    "title": "Sozcu TV",
+    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
