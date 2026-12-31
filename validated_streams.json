@@ -34675,5 +34675,349 @@
     "labels": [],
     "user_agent": null,
     "referrer": null
+  },
+  {
+    "channel": "CNCCajamarca.pe",
+    "feed": "SD",
+    "title": "CNC Cajamarca",
+    "url": "https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNCSantanderdeQuilichao.co",
+    "feed": "SD",
+    "title": "CNC Santander de Quilichao",
+    "url": "https://movil.ejeserver.com/live/cncsantander.m3u8",
+    "quality": "480p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNCSantanderdeQuilichao.co",
+    "feed": "SD",
+    "title": "CNC Santander de Quilichao",
+    "url": "https://video.ejeserver.com/live/cncsantander.m3u8",
+    "quality": "480p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNCTulua.co",
+    "feed": "SD",
+    "title": "CNC Tulua",
+    "url": "https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNDFilmDiscoveryChannel.cn",
+    "feed": "SD",
+    "title": "CND Film Discovery Channel",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNDFilmMiddleSchoolChannel.cn",
+    "feed": "SD",
+    "title": "CND Film Middle School Channel",
+    "url": "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNews.fr",
+    "feed": "SD",
+    "title": "CNews",
+    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNews.fr",
+    "feed": "SD",
+    "title": "CNews",
+    "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNews.fr",
+    "feed": "SD",
+    "title": "CNews",
+    "url": "https://raw.githubusercontent.com/LeBazarDeBryan/XTVZ_/main/Stream/Live/CNews.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CnewsBharat.in",
+    "feed": "SD",
+    "title": "Cnews Bharat",
+    "url": "https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNEWSPRIME.fr",
+    "feed": "HD",
+    "title": "CNEWS PRIME",
+    "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNMNoticias.ar",
+    "feed": "HD",
+    "title": "CNM Noticias",
+    "url": "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": "https://www.centraldenoticiasmadariaga.com"
+  },
+  {
+    "channel": "CNN.us",
+    "feed": "SD",
+    "title": "CNN",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7",
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNN.us",
+    "feed": "SD",
+    "title": "CNN",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_3_1928000.m3u8",
+    "quality": "432p",
+    "labels": [
+      "Not 24/7",
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNBrasil.br",
+    "feed": "SD",
+    "title": "CNN Brasil",
+    "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNenEspanol.us",
+    "feed": "SD",
+    "title": "CNN en Espanol",
+    "url": "https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNenEspanol.us",
+    "feed": "SD",
+    "title": "CNN en Espanol",
+    "url": "https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNHeadlines.us",
+    "feed": "SD",
+    "title": "CNN Headlines",
+    "url": "https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNHeadlinesInternational.us",
+    "feed": "SD",
+    "title": "CNN Headlines International",
+    "url": "https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNHeadlinesInternational.us",
+    "feed": "SD",
+    "title": "CNN Headlines International",
+    "url": "https://jmp2.uk/plu-66c45b36a72e7b0008a2b291.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNHeadlinesInternational.us",
+    "feed": "SD",
+    "title": "CNN Headlines International",
+    "url": "https://jmp2.uk/plu-66c45ba803e3b20008d8c294.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNHeadlinesInternational.us",
+    "feed": "SD",
+    "title": "CNN Headlines International",
+    "url": "https://jmp2.uk/plu-66dff9d46ad04d0008fda4de.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNInternational.us",
+    "feed": "Europe",
+    "title": "CNN International",
+    "url": "https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNInternational.us",
+    "feed": "Europe",
+    "title": "CNN International",
+    "url": "http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNInternational.us",
+    "feed": "LatinAmerica",
+    "title": "CNN International Latin America",
+    "url": "http://168.228.44.241:9997/play/a073/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNNews18.in",
+    "feed": "SD",
+    "title": "CNN News 18",
+    "url": "https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNOriginals.us",
+    "feed": "SD",
+    "title": "CNN Originals",
+    "url": "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNPortugal.pt",
+    "feed": "SD",
+    "title": "CNN Portugal",
+    "url": "https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNPrimaNews.cz",
+    "feed": "SD",
+    "title": "CNN Prima News",
+    "url": "http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNNTurk.tr",
+    "feed": "SD",
+    "title": "CNN Turk",
+    "url": "http://85.117.61.84/cnnturk/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CNTMasTV.do",
+    "feed": "HD",
+    "title": "CNT Mas TV",
+    "url": "https://edge.essastream.com/cntmas/tracks-v1a1/mono.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "COCOTV.do",
+    "feed": "SD",
+    "title": "COCO TV",
+    "url": "https://edge.essastream.com/canalcocotv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "CodeFashionTV.bg",
+    "feed": "SD",
+    "title": "Code Fashion TV",
+    "url": "https://cdn2.invivo.bg/Codefashion_5500/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
