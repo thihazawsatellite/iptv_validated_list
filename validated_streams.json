@@ -25583,5 +25583,317 @@
     ],
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
     "referrer": "mcdn.br.de"
+  },
+  {
+    "channel": "BRFernsehen.de",
+    "feed": "Nord",
+    "title": "BR Fernsehen Nord",
+    "url": "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRFernsehen.de",
+    "feed": "Sud",
+    "title": "BR Fernsehen Sud",
+    "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRFernsehen.de",
+    "feed": "Sud",
+    "title": "BR Fernsehen Sud",
+    "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master360p1200.m3u8",
+    "quality": "360p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "referrer": "mcdn.br.de"
+  },
+  {
+    "channel": "BrianTV.la",
+    "feed": "SD",
+    "title": "Brian TV",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BricveSatrancTV.tr",
+    "feed": "SD",
+    "title": "Satran\u00e7 TV",
+    "url": "http://139.162.182.79/live/test/index.m3u8",
+    "quality": "480p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BrideTV.ng",
+    "feed": "SD",
+    "title": "Bride TV",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_013/Stream/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRIDGE.ru",
+    "feed": "SD",
+    "title": "BRIDGE",
+    "url": "http://58.147.140.106:8000/play/a0hw/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRIDGE.ru",
+    "feed": "SD",
+    "title": "BRIDGE",
+    "url": "http://178.134.1.158:8081/BRIDGE/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRIDGE.ru",
+    "feed": "SD",
+    "title": "BRIDGE",
+    "url": "http://194.143.148.28:8080/RT_DOC/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRIDGERock.ru",
+    "feed": "SD",
+    "title": "BRIDGE Rock",
+    "url": "http://178.134.1.158:8081/BRIDGEROCK/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BrionnaisTV.fr",
+    "feed": "SD",
+    "title": "Brionnais TV",
+    "url": "https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BritainsNextTopModel.se",
+    "feed": "DK",
+    "title": "Britain's Next Top Model",
+    "url": "https://jmp2.uk/plu-67a09ddc21af380008088dc3.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BritainsNextTopModel.se",
+    "feed": "NO",
+    "title": "Britain's Next Top Model",
+    "url": "https://jmp2.uk/plu-67a09e25c070cf00083c40fa.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BritainsNextTopModel.se",
+    "feed": "SE",
+    "title": "Britain's Next Top Model",
+    "url": "https://jmp2.uk/plu-67a09e5921af38000808900a.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BritAsiaTV.uk",
+    "feed": "HD",
+    "title": "Brit Asia TV",
+    "url": "https://hls.autopo.st/hls/britasiatv/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BritBoxMysteries.us",
+    "feed": "SD",
+    "title": "BritBox Mysteries",
+    "url": "https://jmp2.uk/plu-60f5d389985a0c0007357304.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BritBoxMysteries.us",
+    "feed": "SD",
+    "title": "BritBox Mysteries",
+    "url": "https://pb-ippotemhtglhp.akamaized.net/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BritBoxMysteries.us",
+    "feed": "SD",
+    "title": "BritBox Mysteries",
+    "url": "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BritishComedy.us",
+    "feed": "CA",
+    "title": "Pluto TV British Comedy",
+    "url": "https://jmp2.uk/plu-638e11951177840007fdd6b2.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRKNews.in",
+    "feed": "SD",
+    "title": "BRK News",
+    "url": "https://samitaorigin.tangotv.in/BRKNEWS/SAMITAORIGIN/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRKNews.in",
+    "feed": "SD",
+    "title": "BRK News",
+    "url": "https://cdn.pishow.tv/ott/live/1037/master.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BroadCity.se",
+    "feed": "DK",
+    "title": "Broad City",
+    "url": "https://jmp2.uk/plu-65cba73611ced700082123bc.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BroadCity.se",
+    "feed": "NO",
+    "title": "Broad City",
+    "url": "https://jmp2.uk/plu-65cba778ec452d0008acbe86.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRT1.cy",
+    "feed": "SD",
+    "title": "BRT 1",
+    "url": "https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRTV.tr",
+    "feed": "SD",
+    "title": "BRTV",
+    "url": "https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BRTVKakuChildrensChannel.cn",
+    "feed": "SD",
+    "title": "BRTV Kaku Childrens Channel",
+    "url": "http://221.120.140.115:8000/play/a01f",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BSFuji.jp",
+    "feed": "SD",
+    "title": "BS Fuji",
+    "url": "http://136.239.158.18:6610/001/2/ch00000090990000001165/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqH%2B5l99GK8Rg%2FAZvU0C4flytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001376&contentid=ch00000000000000001376&videoid=ch00000090990000001165&recommendtype=0&userid=1293542013193&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FHCWZ7XXFIVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BST.ru",
+    "feed": "SD",
+    "title": "\u0411\u0421\u0422 24 (\u0411\u0440\u0430\u0442\u0441\u043a)",
+    "url": "http://bst.bratsk.ru/hls/bst2/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BST.ru",
+    "feed": "SD",
+    "title": "\u0411\u0421\u0422 (\u0411\u0430\u0448\u043a\u0438\u0440\u0441\u043a\u043e\u0435 \u0441\u043f\u0443\u0442\u043d\u0438\u043a\u043e\u0432\u043e\u0435 \u0442\u0435\u043b\u0435\u0432\u0438\u0434\u0435\u043d\u0438\u0435)",
+    "url": "https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "BSTV.ci",
+    "feed": "SD",
+    "title": "BS TV",
+    "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
   }
 ]
