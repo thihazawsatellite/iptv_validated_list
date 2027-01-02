@@ -117333,5 +117333,351 @@
     "labels": [],
     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
     "referrer": null
+  },
+  {
+    "channel": "Viasat6.hu",
+    "feed": "SD",
+    "title": "Viasat 6",
+    "url": "http://88.212.7.14/live/viasat6/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "ViasatEpicDrama.uk",
+    "feed": "Czechia",
+    "title": "Viasat Epic Drama Czechia",
+    "url": "http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "ViasatEpicDrama.uk",
+    "feed": "Romania",
+    "title": "Viasat Epic Drama Romania",
+    "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViasatEpicDrama.uk",
+    "feed": "Ukraine",
+    "title": "Viasat Epic Drama Ukraine",
+    "url": "http://195.189.60.253/118/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViasatExplore.bg",
+    "feed": "SD",
+    "title": "Viasat Explore",
+    "url": "https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "ViasatExplore.cz",
+    "feed": "SD",
+    "title": "Viasat Explore",
+    "url": "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "ViasatExplore.ro",
+    "feed": "SD",
+    "title": "Viasat Explore",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViasatHistory.bg",
+    "feed": "SD",
+    "title": "Viasat History",
+    "url": "https://shift03.isp.bg/ViasatHistory_HD/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "ViasatHistory.cz",
+    "feed": "SD",
+    "title": "Viasat History",
+    "url": "http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "ViasatHistory.ro",
+    "feed": "SD",
+    "title": "Viasat History",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViasatKino.ro",
+    "feed": "SD",
+    "title": "Viasat Kino",
+    "url": "http://91.235.165.117:8001/play/a055/index.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViasatKino.ro",
+    "feed": "SD",
+    "title": "Viasat Kino",
+    "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViasatNature.bg",
+    "feed": "SD",
+    "title": "Viasat Nature",
+    "url": "https://shift03.isp.bg/ViasatNature_HD/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "ViasatNature.cz",
+    "feed": "SD",
+    "title": "Viasat Nature",
+    "url": "http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "referrer": null
+  },
+  {
+    "channel": "ViasatNature.ro",
+    "feed": "SD",
+    "title": "Viasat Nature",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8",
+    "quality": "576i",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViasatTrueCrime.pl",
+    "feed": "Czechia",
+    "title": "Viasat True Crime Czechia",
+    "url": "http://176.65.153.99:3001/play/a00j/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "viaTelePaese.fr",
+    "feed": "SD",
+    "title": "vi\u00e0T\u00e9l\u00e9Paese",
+    "url": "https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViaTelevision.pe",
+    "feed": "SD",
+    "title": "V\u00eda Televisi\u00f3n",
+    "url": "https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8",
+    "quality": "720p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VIATV.sk",
+    "feed": "SD",
+    "title": "VIA TV",
+    "url": "http://88.212.15.50/live/via_tv/index.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViaX.cl",
+    "feed": "SD",
+    "title": "Via X",
+    "url": "http://45.170.130.224:8000/play/a025/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VICETV.us",
+    "feed": "SD",
+    "title": "VICE TV",
+    "url": "http://23.237.104.106:8080/USA_VICETV/index.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VICETV.us",
+    "feed": "SD",
+    "title": "Vice TV",
+    "url": "https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VICETV.us",
+    "feed": "SD",
+    "title": "VICE",
+    "url": "https://d1ocru52bkg5e9.cloudfront.net/VICE.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VidaMejorTV.us",
+    "feed": "SD",
+    "title": "Vida Mejor TV",
+    "url": "https://tgn.bozztv.com/betterlife/bettervida/bettervida/index.m3u8",
+    "quality": "480p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VideoMediterraneo.it",
+    "feed": "SD",
+    "title": "Video Mediterraneo",
+    "url": "https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VideoMixTV.us",
+    "feed": "SD",
+    "title": "Video Mix TV",
+    "url": "https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VideoTourChannel.cr",
+    "feed": "SD",
+    "title": "Video Tour Channel",
+    "url": "https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VideoTourChannel.cr",
+    "feed": "SD",
+    "title": "Video Tour Channel",
+    "url": "http://k4.usastreams.com/videotour/videotour/playlist.m3u8",
+    "quality": "480p",
+    "labels": [
+      "Not 24/7"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VietnamToday.vn",
+    "feed": "HD",
+    "title": "Vietnam Today",
+    "url": "https://amagi-live.ondemandkorea.com/amgplt0456.m3u8",
+    "quality": "1080p",
+    "labels": [
+      "Geo-blocked"
+    ],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViiMEDIA.in",
+    "feed": "SD",
+    "title": "Vii MEDIA",
+    "url": "https://viimedia.akamaized.net/viimedia/master.m3u8",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "ViiMEDIA.in",
+    "feed": "SD",
+    "title": "Vii MEDIA",
+    "url": "https://viimediacdn.wiseplayout.com/viimedia/master.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "VijayTakkar.in",
+    "feed": "APAC",
+    "title": "Vijay Takkar APAC",
+    "url": "https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd",
+    "quality": "1080p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "vijuTV1000.ru",
+    "feed": "SD",
+    "title": "viju TV1000",
+    "url": "http://185.121.1.163:8083/TV1000/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "vijuTV1000russkoe.ru",
+    "feed": "SD",
+    "title": "viju TV1000 russkoe",
+    "url": "http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8",
+    "quality": "576p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
   }
 ]
